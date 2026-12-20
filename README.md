@@ -13,7 +13,7 @@ survive power cycles and reflashing.
 ![The FLT100 departure schedule](docs/screens/flt100-schedule.svg)
 
 **Documentation, screenshots and the database schema:**
-<https://a-milek.github.io/persondb-terminal/>
+<https://a-milek.github.io/flight-terminal/>
 
 ## The database
 
@@ -48,7 +48,7 @@ erDiagram
 | BAG | tag `ZN100000` | booking → BOOKING, dest → AIRPORT | 762 | 4 096 |
 
 Every column, its type and bound, and how the terminal follows references
-are on the [documentation site](https://a-milek.github.io/persondb-terminal/#database);
+are on the [documentation site](https://a-milek.github.io/flight-terminal/#database);
 the API is [`app/flightdb/flightdb.h`](app/flightdb/flightdb.h).
 
 ## Quick start
@@ -61,7 +61,7 @@ You need:
 - a serial terminal: `sudo apt install picocom`
 
 ```sh
-git clone https://github.com/a-milek/persondb-terminal flight-terminal
+git clone https://github.com/a-milek/flight-terminal
 cd flight-terminal
 ./scripts/flash.sh      # writes firmware/flight-terminal-nrf5340dk.hex to the board
 ./scripts/connect.sh    # opens the terminal UI
@@ -160,7 +160,7 @@ downloads the ARM toolchain on the first run.
 
 ```sh
 mkdir flight-ws && cd flight-ws              # the west workspace
-git clone https://github.com/a-milek/persondb-terminal flight-terminal
+git clone https://github.com/a-milek/flight-terminal
 ./flight-terminal/scripts/build.sh         # -> build/flight-terminal/zephyr/zephyr.hex
 ./flight-terminal/scripts/flash.sh build/flight-terminal/zephyr/zephyr.hex
 ```

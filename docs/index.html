@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flight Terminal — a relational flight database on a microcontroller</title>
 <meta name="description" content="Flight Terminal is a green-screen airline terminal running on an nRF5340 DK: a relational database of airports, airlines, aircraft, crew, flights, passengers, bookings and bags, stored in 8 MB of QSPI flash with the BaltaDB storage stack.">
-<link rel="canonical" href="https://a-milek.github.io/persondb-terminal/">
+<link rel="canonical" href="https://a-milek.github.io/flight-terminal/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Flight Terminal — a relational flight database on a microcontroller">
 <meta property="og:description" content="Eight related tables, 3 578 records, one 8 MB flash chip. A 1990s-style airline terminal on the nRF5340 DK, built on BaltaDB.">
-<meta property="og:image" content="https://a-milek.github.io/persondb-terminal/screens/og.png">
-<meta property="og:url" content="https://a-milek.github.io/persondb-terminal/">
+<meta property="og:image" content="https://a-milek.github.io/flight-terminal/screens/og.png">
+<meta property="og:url" content="https://a-milek.github.io/flight-terminal/">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -18,7 +18,7 @@
   "@type": "SoftwareSourceCode",
   "name": "Flight Terminal",
   "description": "A relational flight information database with a full-screen terminal interface, running on the Nordic nRF5340 DK under Zephyr RTOS.",
-  "codeRepository": "https://github.com/a-milek/persondb-terminal",
+  "codeRepository": "https://github.com/a-milek/flight-terminal",
   "programmingLanguage": "C",
   "runtimePlatform": "Zephyr RTOS",
   "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -160,7 +160,7 @@ footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--m
       <a href="#database">Database</a>
       <a href="#storage">Storage</a>
       <a href="#start">Get started</a>
-      <a href="https://github.com/a-milek/persondb-terminal">GitHub</a>
+      <a href="https://github.com/a-milek/flight-terminal">GitHub</a>
     </nav>
   </div>
 </header>
@@ -179,7 +179,7 @@ footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--m
   </p>
   <div class="cta">
     <a class="btn primary" href="#database">See the schema</a>
-    <a class="btn" href="https://github.com/a-milek/persondb-terminal">Source on GitHub</a>
+    <a class="btn" href="https://github.com/a-milek/flight-terminal">Source on GitHub</a>
   </div>
   <img class="screen" src="screens/flt100-schedule.svg" width="800" height="512"
        alt="The FLT100 departure schedule: flights with route, scheduled and estimated times, aircraft type, gate and live status">
@@ -583,7 +583,7 @@ footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--m
       open-source storage stack for Zephyr RTOS that keeps databases on raw
       flash with bounded RAM and is designed to survive power loss at any instruction.
       Flight Terminal uses it as a library, pinned to an exact commit in
-      <a href="https://github.com/a-milek/persondb-terminal/blob/HEAD/west.yml"><code>west.yml</code></a>.
+      <a href="https://github.com/a-milek/flight-terminal/blob/HEAD/west.yml"><code>west.yml</code></a>.
     </p>
 
     <div class="cols" style="margin-top:28px">
@@ -622,7 +622,7 @@ footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--m
       <div class="card">
         <h3>On the nRF5340 DK</h3>
         <p>Prebuilt firmware is in the repository. You need nRF Util or nrfjprog, and picocom.</p>
-<pre><code>git clone https://github.com/a-milek/persondb-terminal flight-terminal
+<pre><code>git clone https://github.com/a-milek/flight-terminal
 cd flight-terminal
 ./scripts/flash.sh
 ./scripts/connect.sh</code></pre>
@@ -639,7 +639,7 @@ cd flight-terminal
         <h3>From source</h3>
         <p>Builds inside Zephyr's CI image, with Zephyr, BaltaDB and every module pinned in <code>west.yml</code>.</p>
 <pre><code>mkdir flight-ws && cd flight-ws
-git clone https://github.com/a-milek/persondb-terminal flight-terminal
+git clone https://github.com/a-milek/flight-terminal
 ./flight-terminal/scripts/build.sh</code></pre>
       </div>
     </div>
@@ -650,7 +650,7 @@ git clone https://github.com/a-milek/persondb-terminal flight-terminal
 <footer>
   <div class="wrap">
     Flight Terminal · Apache-2.0 ·
-    <a href="https://github.com/a-milek/persondb-terminal">github.com/a-milek/persondb-terminal</a> ·
+    <a href="https://github.com/a-milek/flight-terminal">github.com/a-milek/flight-terminal</a> ·
     storage by <a href="https://github.com/wmilek/key_value_db">BaltaDB</a> ·
     built with <a href="https://zephyrproject.org/">Zephyr RTOS</a>.
     All airports, airlines and people are fictional.

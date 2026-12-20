@@ -35,10 +35,10 @@ manifest:
     # Zephyr module.
     - name: key_value_db
       remote: wmilek
-      revision: 8fe5155a4853085fe73bd34dfcba526b5888062f
+      revision: 32ec647369f5d0ccb4e87bc2ee595e78eebd1663
       path: modules/lib/key_value_db
     # UBI flash virtualization under blob_db (CONFIG_BLOB_DB_BACKEND_UBI).
     - name: zephyr-ubi
       remote: kamil-kielbasa
-      revision: d66b599af9ef75b7d2b272a697f59bc11c247f64   # v0.1.0
+      revision: f8b0e0fbdbf86b82ecaf572893ef69d06d881c44   # v0.1.3
       path: modules/lib/zephyr-ubi

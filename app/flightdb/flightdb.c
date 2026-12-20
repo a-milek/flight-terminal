@@ -388,6 +388,18 @@ int flightdb_erase(struct flightdb *db)
 	return create_store(db);
 }
 
+int flightdb_format(void)
+{
+	/* blob_db's deliberate-discard path for a store its mount refused:
+	 * it needs no mount and leaves the store mounted and empty. */
+	int rc = blob_db_format();
+
+	if (rc != 0) {
+		LOG_ERR("blob_db_format: %d", rc);
+	}
+	return rc;
+}
+
 /* -- records ------------------------------------------------------------ */
 
 int flightdb_airport_put(struct flightdb *db, uint32_t index,

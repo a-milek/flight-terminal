@@ -267,6 +267,22 @@ int flightdb_close(struct flightdb *db);
  */
 int flightdb_erase(struct flightdb *db);
 
+/**
+ * @brief Discard the whole store on the partition, for one flightdb_open()
+ *        refused with -ENOTSUP: a store written by a build with another
+ *        on-flash format, which this build can neither read nor erase table by
+ *        table.
+ *
+ * Unlike flightdb_erase(), this takes everything on the partition with it,
+ * other registry keys included, so it is only ever run on an operator's
+ * explicit confirmation. Needs no open store; follow it with flightdb_open().
+ *
+ * @retval 0        the partition holds an empty store
+ * @retval -ENOTSUP the build cannot use this partition's geometry at all
+ * @retval -EIO     flash error
+ */
+int flightdb_format(void);
+
 /* -- records ------------------------------------------------------------ */
 
 /**

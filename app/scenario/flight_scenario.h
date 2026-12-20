@@ -69,4 +69,11 @@ int flight_scenario_verify(struct flight_scenario *s, struct flight_verify_repor
 /** Empty the flight store. */
 int flight_scenario_erase(struct flight_scenario *s);
 
+/**
+ * @brief Discard a store this build cannot open (flight_scenario_open()
+ *        returned -ENOTSUP), the whole partition with it, and open an empty
+ *        one. Only on the operator's explicit confirmation.
+ */
+int flight_scenario_format(struct flight_scenario *s);
+
 #endif /* APP_CBOR_PERSONDB_FLIGHT_SCENARIO_H_ */

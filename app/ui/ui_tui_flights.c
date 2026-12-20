@@ -18,6 +18,7 @@
  */
 
 #include <ctype.h>
+#include <errno.h>
 #include <stdio.h>
 #include <string.h>
 
@@ -1782,9 +1783,14 @@ static void store_reset(void)
 	int rc;
 
 	busy("Reset", "Erasing the flight store...", 0, 0);
-	rc = g_open ? flight_scenario_erase(&g_s) : flight_scenario_open(&g_s);
-	if (!g_open && rc == 0) {
-		rc = flight_scenario_erase(&g_s);
+	if (!g_open && g_open_rc == -ENOTSUP) {
+		/* Confirmed in act_reset() as an erase of the whole partition. */
+		rc = flight_scenario_format(&g_s);
+	} else {
+		rc = g_open ? flight_scenario_erase(&g_s) : flight_scenario_open(&g_s);
+		if (!g_open && rc == 0) {
+			rc = flight_scenario_erase(&g_s);
+		}
 	}
 	g_open = (rc == 0);
 	g_open_rc = rc;
@@ -1817,6 +1823,15 @@ static void store_reset(void)
 
 static void act_reset(void)
 {
+	/* A store this build cannot read can only be discarded whole, which
+	 * takes anything else on the flash too; say so before asking. */
+	if (!g_open && g_open_rc == -ENOTSUP) {
+		if (confirm("Reset", "The flash holds a store from another build.",
+			    "Erase the whole flash partition?")) {
+			store_reset();
+		}
+		return;
+	}
 	if (confirm("Reset", "Erase every flight and booking?",
 		    "This cannot be undone.")) {
 		store_reset();

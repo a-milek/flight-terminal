@@ -308,3 +308,10 @@ int flight_scenario_erase(struct flight_scenario *s)
 {
 	return flightdb_erase(s->db);
 }
+
+int flight_scenario_format(struct flight_scenario *s)
+{
+	int rc = flightdb_format();
+
+	return (rc != 0) ? rc : flightdb_open(&s->db);
+}

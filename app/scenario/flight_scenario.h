@@ -9,8 +9,8 @@
  * Returns structs, never prints.
  */
 
-#ifndef APP_CBOR_PERSONDB_FLIGHT_SCENARIO_H_
-#define APP_CBOR_PERSONDB_FLIGHT_SCENARIO_H_
+#ifndef FLIGHT_TERMINAL_FLIGHT_SCENARIO_H_
+#define FLIGHT_TERMINAL_FLIGHT_SCENARIO_H_
 
 #include <stdint.h>
 
@@ -76,4 +76,4 @@ int flight_scenario_erase(struct flight_scenario *s);
  */
 int flight_scenario_format(struct flight_scenario *s);
 
-#endif /* APP_CBOR_PERSONDB_FLIGHT_SCENARIO_H_ */
+#endif /* FLIGHT_TERMINAL_FLIGHT_SCENARIO_H_ */

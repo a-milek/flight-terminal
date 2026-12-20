@@ -15,8 +15,8 @@
  * from the terminal beyond VT100 and colour.
  */
 
-#ifndef APP_CBOR_PERSONDB_TUI_H_
-#define APP_CBOR_PERSONDB_TUI_H_
+#ifndef FLIGHT_TERMINAL_TUI_H_
+#define FLIGHT_TERMINAL_TUI_H_
 
 #include <stdbool.h>
 #include <stddef.h>
@@ -140,4 +140,4 @@ bool busy(const char *title, const char *what, uint32_t done, uint32_t total);
  *  exits; a board parks until a key. Returns false if the operator declined. */
 bool sign_off(void (*close)(void));
 
-#endif /* APP_CBOR_PERSONDB_TUI_H_ */
+#endif /* FLIGHT_TERMINAL_TUI_H_ */

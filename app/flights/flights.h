@@ -24,8 +24,8 @@
  * is at; later bookings go to the same travellers again, in another order.
  */
 
-#ifndef APP_CBOR_PERSONDB_FLIGHTS_H_
-#define APP_CBOR_PERSONDB_FLIGHTS_H_
+#ifndef FLIGHT_TERMINAL_FLIGHTS_H_
+#define FLIGHT_TERMINAL_FLIGHTS_H_
 
 #include <stdint.h>
 
@@ -83,4 +83,4 @@ void flights_bag(uint32_t booking, uint32_t k, struct flightdb_bag *out);
 }
 #endif
 
-#endif /* APP_CBOR_PERSONDB_FLIGHTS_H_ */
+#endif /* FLIGHT_TERMINAL_FLIGHTS_H_ */

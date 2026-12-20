@@ -15,11 +15,12 @@
  * points: a booking names its passenger and flight, a bag its booking, and an
  * aircraft or a crew member the flights it works.
  *
- * Concurrency: single-threaded (FINDINGS.md K7).
+ * Concurrency: single-threaded, because kvhash's scratch buffers are shared
+ * by all maps.
  */
 
-#ifndef APP_CBOR_PERSONDB_FLIGHTDB_H_
-#define APP_CBOR_PERSONDB_FLIGHTDB_H_
+#ifndef FLIGHT_TERMINAL_FLIGHTDB_H_
+#define FLIGHT_TERMINAL_FLIGHTDB_H_
 
 #include <stdbool.h>
 #include <stddef.h>
@@ -384,4 +385,4 @@ int flightdb_stat(struct flightdb *db, struct flightdb_stat *out);
 }
 #endif
 
-#endif /* APP_CBOR_PERSONDB_FLIGHTDB_H_ */
+#endif /* FLIGHT_TERMINAL_FLIGHTDB_H_ */

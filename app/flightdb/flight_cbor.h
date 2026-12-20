@@ -33,8 +33,8 @@
  *               16: crew held, 17: bags held }                  (version 3)
  */
 
-#ifndef APP_CBOR_PERSONDB_FLIGHT_CBOR_H_
-#define APP_CBOR_PERSONDB_FLIGHT_CBOR_H_
+#ifndef FLIGHT_TERMINAL_FLIGHT_CBOR_H_
+#define FLIGHT_TERMINAL_FLIGHT_CBOR_H_
 
 #include <stddef.h>
 #include <stdint.h>
@@ -129,4 +129,4 @@ int fldb_sb_cbor_encode(const struct fldb_superblock *sb, uint8_t *buf,
 int fldb_sb_cbor_decode(const uint8_t *buf, size_t len,
 			struct fldb_superblock *out);
 
-#endif /* APP_CBOR_PERSONDB_FLIGHT_CBOR_H_ */
+#endif /* FLIGHT_TERMINAL_FLIGHT_CBOR_H_ */

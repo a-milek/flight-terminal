@@ -3,15 +3,15 @@
 # Copyright (c) 2026
 # SPDX-License-Identifier: Apache-2.0
 
-module = APP_CBOR_PERSONDB
-module-str = APP_CBOR_PERSONDB
+module = FLIGHT_TERMINAL
+module-str = FLIGHT_TERMINAL
 source "subsys/logging/Kconfig.template.log_config"
 
 # The full-screen terminal on the console UART, navigated with the arrow keys.
 # Needs a VT100-compatible terminal (minicom, picocom, screen, PuTTY); the size
 # is queried at start and with Ctrl+L. The log backends are paused while it
 # runs.
-config APP_CBOR_PERSONDB_TUI
+config FLIGHT_TERMINAL_TUI
 	bool
 	default y
 	select SERIAL
@@ -25,7 +25,7 @@ choice UART_NATIVE_PTY_0
 	default UART_NATIVE_PTY_0_ON_STDINOUT
 endchoice
 
-config APP_CBOR_PERSONDB_FRESH_START
+config FLIGHT_TERMINAL_FRESH_START
 	bool "Erase the store at boot (start over)"
 	help
 	  Drop everything before opening, so this run behaves like the very

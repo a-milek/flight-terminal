@@ -22,7 +22,7 @@
  * crew and "gNNNN" bags.
  *
  * This is the only file of the flight database that names a key, a blob id or a
- * map operation (the flight half of DESIGN.md A7).
+ * map operation.
  */
 
 #include <errno.h>
@@ -42,7 +42,7 @@
 #include "flight_cbor.h"
 #include "flightdb.h"
 
-LOG_MODULE_REGISTER(flightdb, CONFIG_APP_CBOR_PERSONDB_LOG_LEVEL);
+LOG_MODULE_REGISTER(flightdb, CONFIG_FLIGHT_TERMINAL_LOG_LEVEL);
 
 #define FLDB_MAGIC       0x464c4442u /* 'FLDB' */
 #define FLDB_ROOTREG_KEY ROOTREG_KEY(FLDB_MAGIC, 0)
@@ -60,7 +60,7 @@ struct flightdb {
 /* One store per image. */
 static struct flightdb g_db;
 
-/* CONFIG_APP_CBOR_PERSONDB_FRESH_START has run this boot. */
+/* CONFIG_FLIGHT_TERMINAL_FRESH_START has run this boot. */
 static bool g_erased;
 
 /* -- plumbing ----------------------------------------------------------- */
@@ -87,8 +87,8 @@ static int map_set(struct flightdb *db, uint64_t root, const char *k,
 	db->st.map_sets++;
 	rc = db->ops->set(root, k, strlen(k), val, len);
 	if (rc == -ENOSPC) {
-		/* Bucket overflow or the directory blob unplaceable — the same
-		 * two walls of kvhash (FINDINGS.md K2, K13). */
+		/* kvhash's two limits: a bucket overflowed, or no sector has
+		 * room for the directory blob. */
 		db->st.enospc_hits++;
 		LOG_ERR("map full on key '%s'", k);
 	}
@@ -208,7 +208,7 @@ static int create_ops_maps(struct flightdb *db)
 /*
  * Allocate and create every map, then bind the superblock last: that one
  * write publishes the store. A crash before it leaks the map roots until a
- * format (FINDINGS.md B8).
+ * format.
  */
 static int create_store(struct flightdb *db)
 {
@@ -308,7 +308,7 @@ int flightdb_open(struct flightdb **out)
 		return rc;
 	}
 	/* Once per boot: later opens keep what this run writes. */
-	if (IS_ENABLED(CONFIG_APP_CBOR_PERSONDB_FRESH_START) && !g_erased) {
+	if (IS_ENABLED(CONFIG_FLIGHT_TERMINAL_FRESH_START) && !g_erased) {
 		g_erased = true;
 		rc = blob_db_erase_all();
 		if (rc != 0) {
@@ -366,7 +366,7 @@ int flightdb_close(struct flightdb *db)
 /*
  * Destroy the maps first, then build new ones and commit. A crash in between
  * leaves a superblock naming destroyed maps, which the next erase destroys
- * again (-ENOENT, taken as done) — the order DESIGN.md §12.3 uses for drops.
+ * again (-ENOENT, taken as done); unlinking first would leak their blobs.
  * blob_db_erase_all() would be one write instead, and would take anything
  * else on the flash with it.
  */

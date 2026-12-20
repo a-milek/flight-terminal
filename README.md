@@ -181,7 +181,6 @@ app/             the Zephyr application
   scenario/      operations on the store: fill, verify, reset
   flightdb/      the flight database API
   flights/       the generator for the made-up airline
-  DESIGN.md      how the storage is laid out, and why
 docs/            the documentation site (GitHub Pages) and its screenshots
 firmware/        prebuilt firmware for the nRF5340 DK
 scripts/         build.sh, flash.sh, connect.sh, sim.sh, mkdb.py

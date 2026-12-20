@@ -60,7 +60,7 @@ if $BUILD || [ ! -f "$WS/$EXE" ]; then
 	echo "Building the simulator in $WS/$BUILD_DIR..."
 	docker run --rm --network host -u "$(id -u):$(id -g)" -e HOME=/tmp -v "$WS":/ws -w /ws \
 		"$IMAGE" bash -c "ZEPHYR_SDK_INSTALL_DIR=/ws/.zephyr-sdk/zephyr-sdk-$SDK_VER \
-		west build -p auto -b native_sim -d $BUILD_DIR $NAME/app" |
+		west build -p always -b native_sim -d $BUILD_DIR $NAME/app" |
 		grep -E 'warning:|error:|FAILED|Linking C executable' || true
 	[ -f "$WS/$EXE" ] || { echo "sim.sh: the build failed" >&2; exit 1; }
 fi
@@ -81,5 +81,16 @@ fi
 
 # The simulator reads the UART from stdin but leaves the terminal in line
 # mode; switch it to one key at a time without echo, as picocom does.
+#
+# With 32-bit libraries on the host (Debian: dpkg --add-architecture i386,
+# then apt install libc6:i386) it runs directly; otherwise in Docker.
+if [ -e /lib/ld-linux.so.2 ]; then
+	[ -n "$DB" ] && FLASH_ARGS=("${FLASH_ARGS[@]/#-flash=\/db\//-flash=$(dirname "$FILE")/}")
+	saved=$(stty -g)
+	trap 'stty "$saved"' EXIT
+	stty -icanon -echo -icrnl min 1
+	"$WS/$EXE" "${FLASH_ARGS[@]}" "$@"
+	exit
+fi
 exec docker run --rm -it -u "$(id -u):$(id -g)" "${MOUNTS[@]}" -w /ws "$IMAGE" \
 	sh -c 'stty -icanon -echo -icrnl min 1; exec "$@"' sh "$EXE" "${FLASH_ARGS[@]}" "$@"

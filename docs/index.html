@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flight Terminal — a relational flight database on a microcontroller</title>
+<meta name="description" content="Flight Terminal is a green-screen airline terminal running on an nRF5340 DK: a relational database of airports, airlines, aircraft, crew, flights, passengers, bookings and bags, stored in 8 MB of QSPI flash with the BaltaDB storage stack.">
+<link rel="canonical" href="https://a-milek.github.io/persondb-terminal/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Flight Terminal — a relational flight database on a microcontroller">
+<meta property="og:description" content="Eight related tables, 3 578 records, one 8 MB flash chip. A 1990s-style airline terminal on the nRF5340 DK, built on BaltaDB.">
+<meta property="og:image" content="https://a-milek.github.io/persondb-terminal/screens/og.png">
+<meta property="og:url" content="https://a-milek.github.io/persondb-terminal/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "Flight Terminal",
+  "description": "A relational flight information database with a full-screen terminal interface, running on the Nordic nRF5340 DK under Zephyr RTOS.",
+  "codeRepository": "https://github.com/a-milek/persondb-terminal",
+  "programmingLanguage": "C",
+  "runtimePlatform": "Zephyr RTOS",
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "isBasedOn": {
+    "@type": "SoftwareSourceCode",
+    "name": "BaltaDB",
+    "codeRepository": "https://github.com/wmilek/key_value_db"
+  }
+}
+</script>
+<style>
+:root {
+  --bg: #07100a;
+  --panel: #0c1a10;
+  --panel-2: #10241a;
+  --line: #1f3a28;
+  --text: #d6e8da;
+  --muted: #8fae98;
+  --green: #5fe07a;
+  --green-dim: #33c94a;
+  --amber: #f2c14e;
+  --code-bg: #050a05;
+  --radius: 10px;
+  --max: 1080px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--green); text-underline-offset: 3px; }
+a:hover { color: #9dffad; }
+code, pre, .mono { font-family: "DejaVu Sans Mono", Menlo, Consolas, monospace; }
+code { font-size: .88em; background: var(--panel-2); padding: .1em .35em; border-radius: 4px; }
+pre {
+  background: var(--code-bg); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 14px 16px; overflow-x: auto; font-size: 14px; line-height: 1.5;
+}
+pre code { background: none; padding: 0; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 16px; }
+
+/* header */
+header.top {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(7, 16, 10, .92); backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--line);
+}
+header.top .wrap { display: flex; align-items: center; gap: 20px; height: 56px; }
+.brand { white-space: nowrap; font-family: "DejaVu Sans Mono", Menlo, monospace; font-weight: 700; color: var(--green); text-decoration: none; letter-spacing: .04em; }
+.brand span { color: var(--muted); font-weight: 400; }
+nav { display: flex; gap: 18px; margin-left: auto; font-size: 15px; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
+nav::-webkit-scrollbar { display: none; }
+@media (max-width: 560px) { nav { gap: 14px; font-size: 14px; } header.top .wrap { gap: 14px; } }
+nav a { color: var(--muted); text-decoration: none; }
+nav a:hover { color: var(--green); }
+
+/* hero */
+.hero { padding-top: 56px; padding-bottom: 32px; }
+.eyebrow { font-family: "DejaVu Sans Mono", Menlo, monospace; color: var(--green-dim); font-size: 14px; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 10px; }
+h1 { font-size: clamp(30px, 5vw, 48px); line-height: 1.15; margin: 0 0 18px; letter-spacing: -.01em; }
+.lead { font-size: 19px; color: var(--muted); max-width: 720px; margin: 0 0 26px; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
+.btn {
+  display: inline-block; padding: 10px 18px; border-radius: 8px; text-decoration: none;
+  font-weight: 600; font-size: 15px; border: 1px solid var(--green-dim); color: var(--green);
+}
+.btn.primary { background: var(--green); color: #04140a; border-color: var(--green); }
+.btn:hover { filter: brightness(1.1); }
+.screen {
+  display: block; width: 100%; height: auto; border-radius: var(--radius);
+  border: 1px solid var(--line); box-shadow: 0 20px 60px rgba(0, 0, 0, .55), 0 0 0 1px rgba(95, 224, 122, .06);
+}
+
+/* facts */
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 36px 0 0; }
+.fact { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+.fact b { display: block; font-family: "DejaVu Sans Mono", Menlo, monospace; font-size: 26px; color: var(--green); line-height: 1.2; }
+.fact span { color: var(--muted); font-size: 14px; }
+
+section { padding: 56px 0; border-top: 1px solid var(--line); }
+h2 { font-size: 30px; margin: 0 0 12px; }
+h3 { font-size: 20px; margin: 32px 0 10px; }
+.section-lead { color: var(--muted); max-width: 760px; margin: 0 0 28px; }
+
+/* gallery */
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 480px), 1fr)); gap: 22px; }
+figure { margin: 0; }
+figcaption { font-size: 15px; color: var(--muted); margin-top: 8px; }
+figcaption b { color: var(--text); font-family: "DejaVu Sans Mono", Menlo, monospace; font-weight: 600; }
+
+/* schema */
+.er { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; overflow-x: auto; scrollbar-color: #2f5a3c transparent; }
+pre { scrollbar-color: #2f5a3c transparent; }
+.er svg { display: block; min-width: 760px; width: 100%; height: auto; }
+.tables { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 460px), 1fr)); gap: 18px; margin-top: 28px; }
+.tbl { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.tbl header { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 14px; background: var(--panel-2); border-bottom: 1px solid var(--line); }
+.tbl header b { font-family: "DejaVu Sans Mono", Menlo, monospace; color: var(--green); letter-spacing: .04em; }
+.tbl header span { font-size: 13px; color: var(--muted); }
+.tbl table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.tbl td { padding: 5px 14px; border-top: 1px solid rgba(31, 58, 40, .6); vertical-align: top; }
+.tbl tr:first-child td { border-top: 0; }
+.tbl td:first-child { font-family: "DejaVu Sans Mono", Menlo, monospace; white-space: nowrap; width: 1%; }
+.tbl td:nth-child(2) { color: var(--muted); }
+.k { font-size: 11px; font-family: "DejaVu Sans Mono", Menlo, monospace; padding: 1px 5px; border-radius: 4px; margin-left: 6px; vertical-align: 1px; }
+.k.pk { background: var(--green); color: #04140a; }
+.k.fk { border: 1px solid var(--amber); color: var(--amber); }
+.legend { font-size: 14px; color: var(--muted); margin-top: 10px; }
+
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+.card h3 { margin-top: 0; }
+.card p:last-child, .card ul:last-child { margin-bottom: 0; }
+ul.tight { padding-left: 20px; }
+ul.tight li { margin: 4px 0; }
+
+/* stack */
+.stack { display: grid; gap: 8px; max-width: 760px; }
+.layer { display: grid; grid-template-columns: 190px 1fr; gap: 16px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--green-dim); border-radius: 8px; padding: 10px 16px; }
+.layer b { font-family: "DejaVu Sans Mono", Menlo, monospace; color: var(--green); font-size: 15px; }
+.layer span { color: var(--muted); font-size: 15px; }
+.layer.balta { border-left-color: var(--amber); }
+.layer.balta b { color: var(--amber); }
+@media (max-width: 560px) { .layer { grid-template-columns: 1fr; gap: 2px; } }
+
+footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">FLT<span>/</span>TERMINAL</a>
+    <nav>
+      <a href="#screens">Screens</a>
+      <a href="#database">Database</a>
+      <a href="#storage">Storage</a>
+      <a href="#start">Get started</a>
+      <a href="https://github.com/a-milek/persondb-terminal">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap hero">
+  <p class="eyebrow">nRF5340 DK · Zephyr RTOS · 8 MB QSPI flash</p>
+  <h1>A relational flight database on a microcontroller</h1>
+  <p class="lead">
+    Flight Terminal is a made-up airline's flight information system with a
+    1990s green-screen interface. Underneath is a small relational database of
+    eight related tables: airports, airlines, aircraft, crew, flights,
+    passengers, bookings and bags. It runs on a Nordic nRF5340 development kit
+    and keeps every record in external flash, so the data survives power cuts
+    and reflashing.
+  </p>
+  <div class="cta">
+    <a class="btn primary" href="#database">See the schema</a>
+    <a class="btn" href="https://github.com/a-milek/persondb-terminal">Source on GitHub</a>
+  </div>
+  <img class="screen" src="screens/flt100-schedule.svg" width="800" height="512"
+       alt="The FLT100 departure schedule: flights with route, scheduled and estimated times, aircraft type, gate and live status">
+
+  <div class="facts">
+    <div class="fact"><b>8</b><span>related tables</span></div>
+    <div class="fact"><b>3 578</b><span>records in the demo day</span></div>
+    <div class="fact"><b>17</b><span>terminal screens</span></div>
+    <div class="fact"><b>8 MB</b><span>QSPI NOR flash</span></div>
+    <div class="fact"><b>1</b><span>registry entry reaches it all</span></div>
+  </div>
+</div>
+
+<section id="screens">
+  <div class="wrap">
+    <h2>Screens</h2>
+    <p class="section-lead">
+      Every screen reads what the store holds, at the moment you open it.
+      These are captures of the real firmware running in Zephyr's simulator on
+      a database filled with the generated demo day. Keys <code>1</code> to
+      <code>9</code> switch screens, Enter follows a reference, and F3 goes back.
+    </p>
+    <div class="gallery">
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt110-flight.svg" width="800" height="512" alt="Flight display for KR0537 with route, times, gate, cabin load and both airports">
+        <figcaption><b>FLT110 flight display.</b> One flight row joined to its two airports, its airline and the aircraft flying it.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt110-manifest.svg" width="800" height="512" alt="Passenger manifest pop-up listing the bookings on flight KR0537">
+        <figcaption><b>Manifest.</b> The bookings that reference this flight, each joined to its passenger.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt110-crew.svg" width="800" height="512" alt="Crew pop-up listing captain, first officer, purser and attendants of a flight">
+        <figcaption><b>Crew.</b> The crew members whose duty list names this flight.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt200-airports.svg" width="800" height="512" alt="Airport directory with code, name, city, country, UTC offset and elevation">
+        <figcaption><b>FLT200 airport directory.</b> The airports table, keyed by its three-letter code.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt210-airport.svg" width="800" height="512" alt="Airport display for NVK with its departures and arrivals side by side">
+        <figcaption><b>FLT210 airport display.</b> Departures and arrivals: the flights whose origin or destination is this airport.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt300-airlines.svg" width="800" height="512" alt="Airline directory with five airlines, their callsigns, hubs, alliances and fleet sizes">
+        <figcaption><b>FLT300 airline directory.</b> Fleet size is counted from the aircraft table.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt310-airline.svg" width="800" height="512" alt="Airline display for Aurora Airways with its fleet">
+        <figcaption><b>FLT310 airline display.</b> The airline's hub airport, and every aircraft it operates.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt400-fleet.svg" width="800" height="512" alt="Fleet list with registration, type, airline, cabin seats, year built and sectors">
+        <figcaption><b>FLT400 fleet list.</b> The aircraft table, one row per airframe.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt410-aircraft.svg" width="800" height="512" alt="Aircraft display for GR-MWZ with its rotation of three flights">
+        <figcaption><b>FLT410 aircraft display.</b> The aircraft's rotation, the flights it flies in the day, in order.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt500-crew.svg" width="800" height="512" alt="Crew list with staff number, name, rank, airline, base and duties">
+        <figcaption><b>FLT500 crew list.</b> Pilots and cabin crew with their airline and home base.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt510-crew.svg" width="800" height="512" alt="Crew member display listing the three flights the captain works">
+        <figcaption><b>FLT510 crew display.</b> The flights one crew member works.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt600-pax.svg" width="800" height="512" alt="Passenger list with name, title, nationality, birth year and frequent flyer tier">
+        <figcaption><b>FLT600 passenger list.</b> The passengers table.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt610-pax.svg" width="800" height="512" alt="Passenger display with that passenger's two bookings">
+        <figcaption><b>FLT610 passenger display.</b> One passenger and all of their bookings.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt700-pnr.svg" width="800" height="512" alt="Booking list with record locator, flight, name, cabin, seat and status">
+        <figcaption><b>FLT700 booking list.</b> Each row joins a booking to its flight and its passenger.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt710-pnr.svg" width="800" height="512" alt="Booking display for record 762VB8 with passenger, flight, seat, status, bags and fare">
+        <figcaption><b>FLT710 booking display.</b> A booking record with everything it references, and the bags that reference it.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt800-bags.svg" width="800" height="512" alt="Baggage list with tag, record locator, passenger, flight, destination, weight and status">
+        <figcaption><b>FLT800 baggage list.</b> Bag, booking, passenger and flight in one row: a three-table join.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt810-bag.svg" width="800" height="512" alt="Bag display for tag ZN100000 with destination, weight, booking and flight">
+        <figcaption><b>FLT810 bag display.</b> One bag tag, followed back to its booking and flight.</figcaption>
+      </figure>
+      <figure>
+        <img class="screen" loading="lazy" src="screens/flt900-verify.svg" width="800" height="512" alt="System utilities with store statistics and a verify result: pass, 0 bad records">
+        <figcaption><b>FLT900 utilities.</b> Store statistics, and a verify that reads back all 3 578 records and compares each with the generator.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="database">
+  <div class="wrap">
+    <h2>The database</h2>
+    <p class="section-lead">
+      Eight tables, each with a primary key and typed columns, linked by
+      foreign keys. A flight belongs to an airline and flies between two
+      airports. A booking ties a passenger to a flight. A bag belongs to a
+      booking. Aircraft and crew are assigned to the flights they work.
+    </p>
+
+    <div class="er">
+<svg viewBox="0 0 1020 640" role="img" aria-labelledby="er-title" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+  <title id="er-title">Entity-relationship diagram of the eight flight tables</title>
+  <defs>
+    <marker id="one" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse">
+      <path d="M11 1 V11 M7 1 V11" stroke="#f2c14e" stroke-width="1.6" fill="none"/>
+    </marker>
+    <marker id="many" viewBox="0 0 14 14" refX="1" refY="7" markerWidth="14" markerHeight="14" orient="auto-start-reverse">
+      <path d="M1 7 L13 1 M1 7 L13 7 M1 7 L13 13" stroke="#f2c14e" stroke-width="1.6" fill="none"/>
+    </marker>
+    <style>
+      .box { fill: #10241a; stroke: #2f5a3c; stroke-width: 1.5; }
+      .head { fill: #1a3a26; }
+      .name { fill: #5fe07a; font-size: 16px; font-weight: 700; letter-spacing: .05em; }
+      .col { fill: #d6e8da; font-size: 13px; }
+      .pk { fill: #5fe07a; }
+      .fk { fill: #f2c14e; }
+      .rel { stroke: #f2c14e; stroke-width: 1.6; fill: none; opacity: .85; }
+      .lbl { fill: #8fae98; font-size: 12px; }
+    </style>
+  </defs>
+
+  <!-- relations (drawn first, under the boxes) -->
+  <!-- AIRLINE.hub -> AIRPORT -->
+  <path class="rel" d="M270 80 H730" marker-start="url(#many)" marker-end="url(#one)"/>
+  <text class="lbl" x="500" y="72" text-anchor="middle">hub</text>
+  <!-- AIRCRAFT.airline -> AIRLINE -->
+  <path class="rel" d="M80 270 V160" marker-start="url(#many)" marker-end="url(#one)"/>
+  <text class="lbl" x="88" y="246">operator</text>
+  <!-- FLIGHT -> AIRLINE (by designator) -->
+  <path class="rel" d="M400 300 L250 160" marker-start="url(#many)" marker-end="url(#one)"/>
+  <text class="lbl" x="354" y="246">carrier</text>
+  <!-- FLIGHT.from/to -> AIRPORT -->
+  <path class="rel" d="M600 300 L760 160" marker-start="url(#many)" marker-end="url(#one)"/>
+  <text class="lbl" x="666" y="246">from / to</text>
+  <!-- AIRCRAFT.sectors -> FLIGHT -->
+  <path class="rel" d="M270 330 H380" marker-start="url(#one)" marker-end="url(#many)"/>
+  <text class="lbl" x="325" y="322" text-anchor="middle">sectors</text>
+  <!-- CREW.duties -> FLIGHT -->
+  <path class="rel" d="M730 330 H620" marker-start="url(#many)" marker-end="url(#many)"/>
+  <text class="lbl" x="675" y="322" text-anchor="middle">duties</text>
+  <!-- CREW.airline -> AIRLINE (route above) -->
+  <path class="rel" d="M800 270 V190 H150 V160" marker-start="url(#many)" marker-end="url(#one)"/>
+  <text class="lbl" x="500" y="184" text-anchor="middle">airline</text>
+  <!-- CREW.base -> AIRPORT -->
+  <path class="rel" d="M880 270 V160" marker-start="url(#many)" marker-end="url(#one)"/>
+  <text class="lbl" x="888" y="222">base</text>
+  <!-- BOOKING.flight -> FLIGHT -->
+  <path class="rel" d="M500 490 V400" marker-start="url(#many)" marker-end="url(#one)"/>
+  <text class="lbl" x="508" y="450">flight</text>
+  <!-- BOOKING.passenger -> PASSENGER -->
+  <path class="rel" d="M380 540 H270" marker-start="url(#many)" marker-end="url(#one)"/>
+  <text class="lbl" x="325" y="532" text-anchor="middle">passenger</text>
+  <!-- BAG.booking -> BOOKING -->
+  <path class="rel" d="M730 540 H620" marker-start="url(#many)" marker-end="url(#one)"/>
+  <text class="lbl" x="675" y="532" text-anchor="middle">booking</text>
+  <!-- BAG.dest -> AIRPORT (route along the right edge) -->
+  <path class="rel" d="M960 555 H998 V95 H970" marker-start="url(#many)" marker-end="url(#one)"/>
+  <text class="lbl" x="1010" y="330" text-anchor="middle" transform="rotate(-90 1010 330)">dest</text>
+
+  <!-- row 1 -->
+  <g transform="translate(30,30)">
+    <rect class="box" width="240" height="130" rx="8"/><rect class="head" width="240" height="34" rx="8"/><rect class="head" y="20" width="240" height="14"/>
+    <text class="name" x="14" y="23">AIRLINE</text>
+    <text class="col" x="14" y="56"><tspan class="pk">PK</tspan> code   "XA"</text>
+    <text class="col" x="14" y="78">   name, callsign</text>
+    <text class="col" x="14" y="100"><tspan class="fk">FK</tspan> hub → AIRPORT</text>
+    <text class="col" x="14" y="122">   alliance, founded</text>
+  </g>
+  <g transform="translate(730,30)">
+    <rect class="box" width="240" height="130" rx="8"/><rect class="head" width="240" height="34" rx="8"/><rect class="head" y="20" width="240" height="14"/>
+    <text class="name" x="14" y="23">AIRPORT</text>
+    <text class="col" x="14" y="56"><tspan class="pk">PK</tspan> code   "NVK"</text>
+    <text class="col" x="14" y="78">   name, city, country</text>
+    <text class="col" x="14" y="100">   utc_offset, elevation</text>
+    <text class="col" x="14" y="122">   runways, gates</text>
+  </g>
+
+  <!-- row 2 -->
+  <g transform="translate(30,270)">
+    <rect class="box" width="240" height="130" rx="8"/><rect class="head" width="240" height="34" rx="8"/><rect class="head" y="20" width="240" height="14"/>
+    <text class="name" x="14" y="23">AIRCRAFT</text>
+    <text class="col" x="14" y="56"><tspan class="pk">PK</tspan> reg    "GR-MWZ"</text>
+    <text class="col" x="14" y="78"><tspan class="fk">FK</tspan> airline → AIRLINE</text>
+    <text class="col" x="14" y="100"><tspan class="fk">FK</tspan> sectors[≤8] → FLIGHT</text>
+    <text class="col" x="14" y="122">   type, seats[3], built</text>
+  </g>
+  <g transform="translate(380,270)">
+    <rect class="box" width="240" height="130" rx="8" style="stroke:#5fe07a"/><rect class="head" width="240" height="34" rx="8"/><rect class="head" y="20" width="240" height="14"/>
+    <text class="name" x="14" y="23">FLIGHT</text>
+    <text class="col" x="14" y="56"><tspan class="pk">PK</tspan> desig  "KR0537"</text>
+    <text class="col" x="14" y="78"><tspan class="fk">FK</tspan> from, to → AIRPORT</text>
+    <text class="col" x="14" y="100">   dep, block, delay, gate</text>
+    <text class="col" x="14" y="122">   seats[3], booked[3]</text>
+  </g>
+  <g transform="translate(730,270)">
+    <rect class="box" width="240" height="130" rx="8"/><rect class="head" width="240" height="34" rx="8"/><rect class="head" y="20" width="240" height="14"/>
+    <text class="name" x="14" y="23">CREW</text>
+    <text class="col" x="14" y="56"><tspan class="pk">PK</tspan> staff_no  10000</text>
+    <text class="col" x="14" y="78"><tspan class="fk">FK</tspan> airline, base</text>
+    <text class="col" x="14" y="100"><tspan class="fk">FK</tspan> duties[≤3] → FLIGHT</text>
+    <text class="col" x="14" y="122">   name, rank</text>
+  </g>
+
+  <!-- row 3 -->
+  <g transform="translate(30,490)">
+    <rect class="box" width="240" height="130" rx="8"/><rect class="head" width="240" height="34" rx="8"/><rect class="head" y="20" width="240" height="14"/>
+    <text class="name" x="14" y="23">PASSENGER</text>
+    <text class="col" x="14" y="56"><tspan class="pk">PK</tspan> #position</text>
+    <text class="col" x="14" y="78">   surname, given, title</text>
+    <text class="col" x="14" y="100">   nationality, birth_year</text>
+    <text class="col" x="14" y="122">   ffp, tier</text>
+  </g>
+  <g transform="translate(380,490)">
+    <rect class="box" width="240" height="130" rx="8"/><rect class="head" width="240" height="34" rx="8"/><rect class="head" y="20" width="240" height="14"/>
+    <text class="name" x="14" y="23">BOOKING</text>
+    <text class="col" x="14" y="56"><tspan class="pk">PK</tspan> locator "762VB8"</text>
+    <text class="col" x="14" y="78"><tspan class="fk">FK</tspan> passenger → PASSENGER</text>
+    <text class="col" x="14" y="100"><tspan class="fk">FK</tspan> flight → FLIGHT</text>
+    <text class="col" x="14" y="122">   cabin, seat, status, fare</text>
+  </g>
+  <g transform="translate(730,490)">
+    <rect class="box" width="230" height="130" rx="8"/><rect class="head" width="230" height="34" rx="8"/><rect class="head" y="20" width="230" height="14"/>
+    <text class="name" x="14" y="23">BAG</text>
+    <text class="col" x="14" y="56"><tspan class="pk">PK</tspan> tag  "ZN100000"</text>
+    <text class="col" x="14" y="78"><tspan class="fk">FK</tspan> booking → BOOKING</text>
+    <text class="col" x="14" y="100"><tspan class="fk">FK</tspan> dest → AIRPORT</text>
+    <text class="col" x="14" y="122">   weight, status, priority</text>
+  </g>
+</svg>
+    </div>
+    <p class="legend">
+      <span class="k pk">PK</span> key the terminal looks a record up by ·
+      <span class="k fk">FK</span> reference to another table ·
+      the forked end of a line is the "many" side.
+    </p>
+
+    <h3>Tables and columns</h3>
+    <p class="section-lead">
+      Every column has a fixed type and bound, checked before a record is
+      written, so a record is a plain value of known maximum size. On flash
+      each row is stored under its row number; the PK column is the natural
+      key the screens show and search by. Row counts are from the demo day,
+      and capacity is fixed when the store is created.
+    </p>
+    <div class="tables">
+      <div class="tbl"><header><b>FLIGHT</b><span>240 rows · capacity 1 024</span></header><table>
+        <tr><td>desig<span class="k pk">PK</span></td><td>char[7]</td><td>flight number, "XA0421"</td></tr>
+        <tr><td>airline</td><td>char[19]</td><td>operating carrier</td></tr>
+        <tr><td>from, to<span class="k fk">FK</span></td><td>char[3]</td><td>AIRPORT.code</td></tr>
+        <tr><td>dep</td><td>u16</td><td>departure, minute of day UTC</td></tr>
+        <tr><td>block</td><td>u16</td><td>gate-to-gate minutes</td></tr>
+        <tr><td>delay</td><td>u16</td><td>minutes</td></tr>
+        <tr><td>cancelled</td><td>bool</td><td></td></tr>
+        <tr><td>distance</td><td>u16</td><td>nautical miles</td></tr>
+        <tr><td>equipment</td><td>char[4]</td><td>ICAO type, "A320"</td></tr>
+        <tr><td>gate, terminal</td><td>char[4], u8</td><td></td></tr>
+        <tr><td>seats, booked</td><td>u16[3]</td><td>per cabin F / C / Y</td></tr>
+      </table></div>
+
+      <div class="tbl"><header><b>BOOKING</b><span>1 200 rows · capacity 4 096</span></header><table>
+        <tr><td>locator<span class="k pk">PK</span></td><td>char[6]</td><td>record locator, "K7QZ2X"</td></tr>
+        <tr><td>passenger<span class="k fk">FK</span></td><td>u16</td><td>PASSENGER row</td></tr>
+        <tr><td>flight<span class="k fk">FK</span></td><td>u16</td><td>FLIGHT row</td></tr>
+        <tr><td>cabin</td><td>u8</td><td>0 F, 1 C, 2 Y</td></tr>
+        <tr><td>seat</td><td>char[3]</td><td>"32A"; empty if none</td></tr>
+        <tr><td>status</td><td>enum</td><td>CONFIRMED, WAITLISTED, CANCELLED</td></tr>
+        <tr><td>checked_in</td><td>bool</td><td></td></tr>
+        <tr><td>bags</td><td>u8</td><td>bags checked</td></tr>
+        <tr><td>fare</td><td>u32</td><td>whole currency units</td></tr>
+      </table></div>
+
+      <div class="tbl"><header><b>PASSENGER</b><span>600 rows · capacity 1 024</span></header><table>
+        <tr><td>#position<span class="k pk">PK</span></td><td>u16</td><td>row number</td></tr>
+        <tr><td>surname</td><td>char[15]</td><td></td></tr>
+        <tr><td>given</td><td>char[11]</td><td></td></tr>
+        <tr><td>title</td><td>char[4]</td><td>MR, MRS, MS, MSTR…</td></tr>
+        <tr><td>nationality</td><td>char[15]</td><td></td></tr>
+        <tr><td>birth_year</td><td>u16</td><td></td></tr>
+        <tr><td>ffp</td><td>char[9]</td><td>frequent flyer number</td></tr>
+        <tr><td>tier</td><td>enum</td><td>NONE, BLUE, SILVER, GOLD</td></tr>
+      </table></div>
+
+      <div class="tbl"><header><b>BAG</b><span>762 rows · capacity 4 096</span></header><table>
+        <tr><td>tag<span class="k pk">PK</span></td><td>char[8]</td><td>bag tag, "XA482913"</td></tr>
+        <tr><td>booking<span class="k fk">FK</span></td><td>u16</td><td>BOOKING row</td></tr>
+        <tr><td>dest<span class="k fk">FK</span></td><td>char[3]</td><td>AIRPORT.code</td></tr>
+        <tr><td>weight</td><td>u8</td><td>kg</td></tr>
+        <tr><td>status</td><td>enum</td><td>CHECKED, LOADED, OFFLOADED, MISHANDLED</td></tr>
+        <tr><td>priority</td><td>bool</td><td></td></tr>
+      </table></div>
+
+      <div class="tbl"><header><b>AIRPORT</b><span>20 rows · capacity 64</span></header><table>
+        <tr><td>code<span class="k pk">PK</span></td><td>char[3]</td><td>IATA-style code</td></tr>
+        <tr><td>name</td><td>char[23]</td><td></td></tr>
+        <tr><td>city, country</td><td>char[15]</td><td></td></tr>
+        <tr><td>utc_offset</td><td>i8</td><td>hours</td></tr>
+        <tr><td>elevation</td><td>u16</td><td>feet</td></tr>
+        <tr><td>runways, gates</td><td>u8</td><td></td></tr>
+      </table></div>
+
+      <div class="tbl"><header><b>AIRLINE</b><span>5 rows · capacity 16</span></header><table>
+        <tr><td>code<span class="k pk">PK</span></td><td>char[2]</td><td>"XA"</td></tr>
+        <tr><td>name</td><td>char[19]</td><td></td></tr>
+        <tr><td>callsign</td><td>char[11]</td><td></td></tr>
+        <tr><td>hub<span class="k fk">FK</span></td><td>char[3]</td><td>AIRPORT.code</td></tr>
+        <tr><td>country</td><td>char[15]</td><td></td></tr>
+        <tr><td>alliance</td><td>char[11]</td><td></td></tr>
+        <tr><td>founded</td><td>u16</td><td>year</td></tr>
+      </table></div>
+
+      <div class="tbl"><header><b>AIRCRAFT</b><span>115 rows · capacity 256</span></header><table>
+        <tr><td>reg<span class="k pk">PK</span></td><td>char[6]</td><td>registration, "VD-KRA"</td></tr>
+        <tr><td>type</td><td>char[4]</td><td>matches FLIGHT.equipment</td></tr>
+        <tr><td>airline<span class="k fk">FK</span></td><td>char[2]</td><td>AIRLINE.code</td></tr>
+        <tr><td>seats</td><td>u16[3]</td><td>per cabin</td></tr>
+        <tr><td>built</td><td>u16</td><td>year</td></tr>
+        <tr><td>sectors<span class="k fk">FK</span></td><td>u16[≤8]</td><td>FLIGHT rows, in order</td></tr>
+      </table></div>
+
+      <div class="tbl"><header><b>CREW</b><span>636 rows · capacity 1 024</span></header><table>
+        <tr><td>staff_no<span class="k pk">PK</span></td><td>u32</td><td></td></tr>
+        <tr><td>surname, given</td><td>char[15], [11]</td><td></td></tr>
+        <tr><td>rank</td><td>enum</td><td>CAPTAIN, FIRST OFFICER, PURSER, ATTENDANT</td></tr>
+        <tr><td>airline<span class="k fk">FK</span></td><td>char[2]</td><td>AIRLINE.code</td></tr>
+        <tr><td>base<span class="k fk">FK</span></td><td>char[3]</td><td>AIRPORT.code</td></tr>
+        <tr><td>duties<span class="k fk">FK</span></td><td>u16[≤3]</td><td>FLIGHT rows, in order</td></tr>
+      </table></div>
+    </div>
+
+    <h3>How the terminal answers a question</h3>
+    <div class="cols">
+      <div class="card">
+        <h3>Following a reference</h3>
+        <p>
+          Opening booking <code>762VB8</code> reads one booking record. Its
+          <code>passenger</code> and <code>flight</code> columns name rows in
+          those tables, and each is one more lookup by key. The flight's
+          <code>from</code> and <code>to</code> name airports by code. Each
+          step is a hash lookup with a bounded cost, with no scan of the
+          table.
+        </p>
+      </div>
+      <div class="card">
+        <h3>The reverse direction</h3>
+        <p>
+          "Who is booked on KR0537?" has no column to follow: the manifest is
+          the bookings whose <code>flight</code> column names that flight. The
+          terminal reads the booking table's <code>flight</code> and
+          <code>passenger</code> columns once, 2 bytes a row, and answers such
+          questions from them. A flight's aircraft and crew are
+          found the same way, from the <code>sectors</code> and
+          <code>duties</code> lists.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Consistency</h3>
+        <p>
+          A fill writes records in reference order: airports and airlines first,
+          then aircraft and crew, then flights with their bookings, passengers
+          and bags. Row counts are published together, in one atomic write,
+          after each batch. A reader never sees a booking whose flight is not
+          there yet, and a fill stopped partway, by F3 or by a power cut,
+          continues from the last published batch.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="storage">
+  <div class="wrap">
+    <h2>How it is stored</h2>
+    <p class="section-lead">
+      There is no file system and no SQL engine on the chip. Each table is a
+      persistent hash map on flash. One small superblock record names the
+      eight maps and holds their row counts, and the whole database is reached
+      from a single registry entry, <code>'FLDB'</code>.
+    </p>
+    <div class="stack">
+      <div class="layer"><b>Terminal UI</b><span>17 screens, drawn over the serial port; reads only through the table API</span></div>
+      <div class="layer"><b>flightdb</b><span>the eight tables: typed records, bounds checks, row counts, CBOR encoding</span></div>
+      <div class="layer balta"><b>kvhash maps</b><span>one persistent hash map per table; key <code>"b04B0"</code> = booking row 1200</span></div>
+      <div class="layer balta"><b>rootreg</b><span>registry entry <code>'FLDB'</code> → superblock → the eight map roots</span></div>
+      <div class="layer balta"><b>blob_db</b><span>crash-safe records on flash: CRC-checked, atomic updates, compaction</span></div>
+      <div class="layer balta"><b>UBI</b><span>wear levelling and bad-block handling across the erase blocks</span></div>
+      <div class="layer"><b>QSPI NOR</b><span>the DK's 8 MB MX25R6435F, 64 KB erase blocks</span></div>
+    </div>
+    <p class="legend" style="max-width:760px">
+      The four amber layers are
+      <a href="https://github.com/wmilek/key_value_db">BaltaDB</a>, an
+      open-source storage stack for Zephyr RTOS that keeps databases on raw
+      flash with bounded RAM and is designed to survive power loss at any instruction.
+      Flight Terminal uses it as a library, pinned to an exact commit in
+      <a href="https://github.com/a-milek/persondb-terminal/blob/HEAD/west.yml"><code>west.yml</code></a>.
+    </p>
+
+    <div class="cols" style="margin-top:28px">
+      <div class="card">
+        <h3>Records</h3>
+        <ul class="tight">
+          <li>Each row is encoded as canonical CBOR, at most 48 to 160 bytes depending on the table.</li>
+          <li>The key is a table letter and the row number in hex: <code>f0085</code> is flight row 133.</li>
+          <li>A write torn by a power cut fails its CRC and is discarded; a record that does not decode is reported as corrupt. Neither is ever shown as data.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Schema versions</h3>
+        <ul class="tight">
+          <li>The superblock carries a schema version, now 3.</li>
+          <li>Stores from version 1 (airports and flights) and version 2 (plus passengers and bookings) are upgraded in place: their rows are kept and the new tables are added empty.</li>
+          <li>A store this build cannot read is refused, not overwritten.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Footprint</h3>
+        <ul class="tight">
+          <li>Firmware: 150 KB of the nRF5340's 1 MB flash.</li>
+          <li>RAM: 268 KB of 448 KB, all of it allocated at build time.</li>
+          <li>The 64 KB flash sector buffer is the largest single piece.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <h2>Get started</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>On the nRF5340 DK</h3>
+        <p>Prebuilt firmware is in the repository. You need nRF Util or nrfjprog, and picocom.</p>
+<pre><code>git clone https://github.com/a-milek/persondb-terminal flight-terminal
+cd flight-terminal
+./scripts/flash.sh
+./scripts/connect.sh</code></pre>
+        <p>Press <code>F</code> to fill the store with the demo day, then browse.</p>
+      </div>
+      <div class="card">
+        <h3>Without a board</h3>
+        <p>The same firmware runs in Zephyr's native simulator. The only requirement is Docker; the flash is a file.</p>
+<pre><code>./scripts/mkdb.py demo 240   # a filled database
+./scripts/sim.sh demo        # open it</code></pre>
+        <p>Press <code>Q</code> to sign off.</p>
+      </div>
+      <div class="card">
+        <h3>From source</h3>
+        <p>Builds inside Zephyr's CI image, with Zephyr, BaltaDB and every module pinned in <code>west.yml</code>.</p>
+<pre><code>mkdir flight-ws && cd flight-ws
+git clone https://github.com/a-milek/persondb-terminal flight-terminal
+./flight-terminal/scripts/build.sh</code></pre>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Flight Terminal · Apache-2.0 ·
+    <a href="https://github.com/a-milek/persondb-terminal">github.com/a-milek/persondb-terminal</a> ·
+    storage by <a href="https://github.com/wmilek/key_value_db">BaltaDB</a> ·
+    built with <a href="https://zephyrproject.org/">Zephyr RTOS</a>.
+    All airports, airlines and people are fictional.
+  </div>
+</footer>
+</body>
+</html>

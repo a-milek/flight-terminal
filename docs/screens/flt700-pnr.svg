@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 512" width="800" height="512" role="img" aria-label="FLT700 booking list">
+<title>FLT700 booking list</title>
+<rect width="100%" height="100%" rx="10" fill="#050a05"/>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="16" xml:space="preserve">
+<text x="25.6" y="31" textLength="192.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">FLT700  BOOKING LIST</text>
+<text x="217.6" y="31" textLength="566.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">                  FLIGHT INFORMATION         28DEC27 1320Z </text>
+<text x="16.0" y="51" textLength="518.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">-- 1 FLT - 2 APT - 3 AIRL - 4 FLEET - 5 CREW - 6 PAX -</text>
+<rect x="534.4" y="36" width="67.2" height="20" fill="#8dff8a"/>
+<text x="534.4" y="51" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#000"> 7 PNR </text>
+<text x="601.6" y="51" textLength="182.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">- 8 BAG - 9 UTIL --</text>
+<text x="16.0" y="71" textLength="643.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">  RECLOC  FLIGHT   STD  NAME                         CL SEAT STATUS</text>
+<rect x="16.0" y="76" width="768.0" height="20" fill="#8dff8a"/>
+<text x="16.0" y="91" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#000">  762VB8  ZN0100  0000  HAKIMI/ADA MS                C  10K  CHECKED IN         </text>
+<text x="16.0" y="111" textLength="585.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  QKH5ES  ZN0100  0000  UDOVIC/RASHIDA MS            Y  41J  </text>
+<text x="601.6" y="111" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">CHECKED IN</text>
+<text x="16.0" y="131" textLength="585.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  T68WNF  ZN0100  0000  LINDQVIST/ZORA MS            Y  37H  </text>
+<text x="601.6" y="131" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">CHECKED IN</text>
+<text x="16.0" y="151" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  APEN5E  ZN0100  0000  TANAKA/WILHELMINA MS         Y  43J  CONFIRMED          </text>
+<text x="16.0" y="171" textLength="585.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ZGFKHK  ZN0100  0000  OKONKWO/RASHIDA MISS         Y  24F  </text>
+<text x="601.6" y="171" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">CHECKED IN</text>
+<text x="16.0" y="191" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  5F56RP  KR0489  0009  OKONKWO/KAMALA MS            Y  40B  CONFIRMED          </text>
+<text x="16.0" y="211" textLength="585.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  JB8MT7  KR0489  0009  GALLAGHER/LEANDER MR         Y  36J  </text>
+<text x="601.6" y="211" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">CHECKED IN</text>
+<text x="16.0" y="231" textLength="585.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  PXEDJB  KR0489  0009  DESROCHES/SOREN MR           Y  32F  </text>
+<text x="601.6" y="231" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">CHECKED IN</text>
+<text x="16.0" y="251" textLength="585.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  7Q98K2  KR0489  0009  CHAUDHRY/ZORA MS             Y  28B  </text>
+<text x="601.6" y="251" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">CHECKED IN</text>
+<text x="16.0" y="271" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  DYSUQA  KR0489  0009  LINDQVIST/GRETA MRS          Y  49J  CONFIRMED          </text>
+<text x="16.0" y="291" textLength="585.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  VNTW6F  XA0878  0015  HAKIMI/YUSUF MR              Y       </text>
+<text x="601.6" y="291" textLength="86.4" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold" text-decoration="underline">CANCELLED</text>
+<text x="16.0" y="311" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  NHNP3K  XA0878  0015  BRENNAN/TAMSIN MRS           Y  36D  CONFIRMED          </text>
+<text x="16.0" y="331" textLength="585.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  RBSC3M  XA0878  0015  DESROCHES/ZORA MRS           Y  32D  </text>
+<text x="601.6" y="331" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">CHECKED IN</text>
+<text x="16.0" y="351" textLength="585.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  7V49UT  XA0878  0015  KOWALCZYK/HUGO MR            Y  38A  </text>
+<text x="601.6" y="351" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">CHECKED IN</text>
+<text x="16.0" y="371" textLength="585.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  GWFN56  XA0878  0015  WINTERBOURNE/YUSUF MR        Y       </text>
+<text x="601.6" y="371" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold" text-decoration="underline">WAITLISTED</text>
+<text x="16.0" y="391" textLength="585.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  Q526ZQ  KR0367  0019  EKSTROM/YUSUF MR             Y  45J  </text>
+<text x="601.6" y="391" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">CHECKED IN</text>
+<text x="16.0" y="411" textLength="585.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  77R8AK  KR0367  0019  CHAUDHRY/VIKTOR MR           Y  31J  </text>
+<text x="601.6" y="411" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">CHECKED IN</text>
+<text x="16.0" y="431" textLength="585.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  DD5UEJ  KR0367  0019  JANSSEN/ADA MRS              Y  32B  </text>
+<text x="601.6" y="431" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">CHECKED IN</text>
+<text x="16.0" y="451" textLength="604.8" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> &gt;                                                             </text>
+<text x="620.8" y="451" textLength="153.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6"> LINE 1 OF 1200 </text>
+<text x="25.6" y="471" textLength="48.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">ENTER</text>
+<text x="73.6" y="471" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=DISPLAY  </text>
+<text x="169.6" y="471" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F7</text>
+<text x="188.8" y="471" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=BKWD  </text>
+<text x="256.0" y="471" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F8</text>
+<text x="275.2" y="471" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=FWD  </text>
+<text x="332.8" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">/</text>
+<text x="342.4" y="471" textLength="86.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=LOCATE  </text>
+<text x="428.8" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F</text>
+<text x="438.4" y="471" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=FILL  </text>
+<text x="505.6" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">Q</text>
+<text x="515.2" y="471" textLength="268.8" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=SIGN OFF                   </text>
+<rect x="16.0" y="476" width="758.4" height="20" fill="#33c94a"/>
+<text x="16.0" y="491" textLength="758.4" lengthAdjust="spacingAndGlyphs" fill="#000"> 1A  ONLINE                               240 FLIGHTS  1200 BOOKINGS  LU FLT01 </text>
+</g></svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 512" width="800" height="512" role="img" aria-label="Passenger display">
+<title>Passenger display</title>
+<rect width="100%" height="100%" rx="10" fill="#050a05"/>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="16" xml:space="preserve">
+<text x="25.6" y="31" textLength="240.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">FLT610  PASSENGER DISPLAY</text>
+<text x="265.6" y="31" textLength="518.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">             FLIGHT INFORMATION         28DEC27 1320Z </text>
+<text x="16.0" y="51" textLength="441.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">-- 1 FLT - 2 APT - 3 AIRL - 4 FLEET - 5 CREW -</text>
+<rect x="457.6" y="36" width="67.2" height="20" fill="#8dff8a"/>
+<text x="457.6" y="51" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#000"> 6 PAX </text>
+<text x="524.8" y="51" textLength="259.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">- 7 PNR - 8 BAG - 9 UTIL --</text>
+<text x="35.2" y="71" textLength="144.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">1.HAKIMI/ADA MS</text>
+<text x="179.2" y="71" textLength="604.8" lengthAdjust="spacingAndGlyphs" fill="#33c94a">                             NBR 1 OF 600                      </text>
+<text x="16.0" y="91" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  NATIONALITY OSTRAVA NORD                                                      </text>
+<text x="16.0" y="111" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  BORN        2009                                                              </text>
+<text x="35.2" y="131" textLength="230.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">FREQ FLYER  NOT A MEMBER</text>
+<text x="25.6" y="171" textLength="748.8" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">+-[ BOOKINGS (2) ]-----------------------------------------------------------+</text>
+<text x="25.6" y="191" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<rect x="35.2" y="176" width="729.6" height="20" fill="#8dff8a"/>
+<text x="35.2" y="191" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#000"> 762VB8  ZN0100  0000  DRW-YKT  C 10K  CHECKED IN                           </text>
+<text x="764.8" y="191" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="211" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="35.2" y="211" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> 5TPC64  KR0645  2033  PLM-HGV  Y 27K  CONFIRMED                            </text>
+<text x="764.8" y="211" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="231" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="764.8" y="231" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="251" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="764.8" y="251" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="271" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="764.8" y="271" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="291" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="764.8" y="291" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="311" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="764.8" y="311" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="331" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="764.8" y="331" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="351" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="764.8" y="351" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="371" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="764.8" y="371" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="391" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="764.8" y="391" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="411" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="764.8" y="411" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="431" textLength="748.8" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">+----------------------------------------------------------------------------+</text>
+<text x="16.0" y="451" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> &gt;                                                                              </text>
+<text x="25.6" y="471" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F3</text>
+<text x="44.8" y="471" textLength="86.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=RETURN  </text>
+<text x="131.2" y="471" textLength="48.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F7/F8</text>
+<text x="179.2" y="471" textLength="115.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=PREV/NEXT  </text>
+<text x="294.4" y="471" textLength="48.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">ENTER</text>
+<text x="342.4" y="471" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=BOOKING  </text>
+<text x="438.4" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">Q</text>
+<text x="448.0" y="471" textLength="336.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=SIGN OFF                          </text>
+<rect x="16.0" y="476" width="758.4" height="20" fill="#33c94a"/>
+<text x="16.0" y="491" textLength="758.4" lengthAdjust="spacingAndGlyphs" fill="#000"> 1A  ONLINE                               240 FLIGHTS  1200 BOOKINGS  LU FLT01 </text>
+</g></svg>

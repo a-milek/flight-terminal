@@ -7,8 +7,49 @@ browsing the departure schedule, airports, airlines, fleet, crew, passengers,
 bookings and baggage.
 
 The records are stored on the DK's 8 MB external QSPI flash using the
-[key_value_db](https://github.com/wmilek/key_value_db) storage stack, so they
+[BaltaDB](https://github.com/wmilek/key_value_db) storage stack, so they
 survive power cycles and reflashing.
+
+![The FLT100 departure schedule](docs/screens/flt100-schedule.svg)
+
+**Documentation, screenshots and the database schema:**
+<https://a-milek.github.io/persondb-terminal/>
+
+## The database
+
+Eight related tables, each a persistent hash map on flash, reached from one
+registry entry (`'FLDB'`) through a superblock that holds their row counts:
+
+```mermaid
+erDiagram
+    AIRLINE   ||--o{ AIRCRAFT  : operates
+    AIRLINE   ||--o{ FLIGHT    : "flies (designator)"
+    AIRLINE   ||--o{ CREW      : employs
+    AIRPORT   ||--o{ AIRLINE   : "is hub of"
+    AIRPORT   ||--o{ FLIGHT    : "from / to"
+    AIRPORT   ||--o{ CREW      : "is base of"
+    AIRPORT   ||--o{ BAG       : "is destination of"
+    AIRCRAFT  ||--o{ FLIGHT    : "flies (sectors)"
+    CREW      }o--o{ FLIGHT    : "works (duties)"
+    PASSENGER ||--o{ BOOKING   : holds
+    FLIGHT    ||--o{ BOOKING   : "is booked on"
+    BOOKING   ||--o{ BAG       : checks
+```
+
+| Table | Key | References | Demo day | Capacity |
+|---|---|---|--:|--:|
+| AIRPORT | code `NVK` | | 20 | 64 |
+| AIRLINE | code `XA` | hub → AIRPORT | 5 | 16 |
+| AIRCRAFT | registration `GR-MWZ` | airline → AIRLINE, sectors[≤8] → FLIGHT | 115 | 256 |
+| CREW | staff number | airline, base → AIRPORT, duties[≤3] → FLIGHT | 636 | 1 024 |
+| FLIGHT | designator `KR0537` | from, to → AIRPORT | 240 | 1 024 |
+| PASSENGER | row number | | 600 | 1 024 |
+| BOOKING | locator `762VB8` | passenger → PASSENGER, flight → FLIGHT | 1 200 | 4 096 |
+| BAG | tag `ZN100000` | booking → BOOKING, dest → AIRPORT | 762 | 4 096 |
+
+Every column, its type and bound, and how the terminal follows references
+are on the [documentation site](https://a-milek.github.io/persondb-terminal/#database);
+the API is [`app/flightdb/flightdb.h`](app/flightdb/flightdb.h).
 
 ## Quick start
 
@@ -80,6 +121,13 @@ The terminal must be at least 72x20 characters. Larger windows show more rows.
   `./scripts/connect.sh /dev/ttyACM1`.
 - **"No access to /dev/ttyACM0":** add yourself to the port's group (usually
   `dialout`) with `sudo usermod -aG dialout $USER`, then log out and back in.
+- **"NOT SUPPORTED BY THIS BUILD" after updating the firmware:** the flash
+  holds a store written by an older firmware, in a storage format this one
+  cannot read. It is left as it was, not overwritten. To start over, go to
+  Utilities (**9**), choose **Reset flight store** and confirm erasing the
+  whole flash partition, then press **F** to fill it again. The flight data
+  is generated, so nothing real is lost, but anything else on that flash goes
+  with it.
 - **Flashing fails with a protection or readback error:** the chip is locked.
   Run `./scripts/flash.sh --recover`. This erases the internal flash and then
   flashes. The flight store on external flash is not affected.
@@ -134,11 +182,12 @@ app/             the Zephyr application
   flightdb/      the flight database API
   flights/       the generator for the made-up airline
   DESIGN.md      how the storage is laid out, and why
+docs/            the documentation site (GitHub Pages) and its screenshots
 firmware/        prebuilt firmware for the nRF5340 DK
 scripts/         build.sh, flash.sh, connect.sh, sim.sh, mkdb.py
 west.yml         pinned Zephyr, key_value_db and module revisions
 ```
 
 This project is derived from `app_cbor_persondb` in
-[key_value_db](https://github.com/wmilek/key_value_db). It is licensed under
+[BaltaDB](https://github.com/wmilek/key_value_db) (key_value_db). It is licensed under
 Apache-2.0.

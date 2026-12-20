@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 512" width="800" height="512" role="img" aria-label="FLT500 crew list">
+<title>FLT500 crew list</title>
+<rect width="100%" height="100%" rx="10" fill="#050a05"/>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="16" xml:space="preserve">
+<text x="25.6" y="31" textLength="163.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">FLT500  CREW LIST</text>
+<text x="188.8" y="31" textLength="595.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">                     FLIGHT INFORMATION         28DEC27 1320Z </text>
+<text x="16.0" y="51" textLength="355.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">-- 1 FLT - 2 APT - 3 AIRL - 4 FLEET -</text>
+<rect x="371.2" y="36" width="76.8" height="20" fill="#8dff8a"/>
+<text x="371.2" y="51" textLength="76.8" lengthAdjust="spacingAndGlyphs" fill="#000"> 5 CREW </text>
+<text x="448.0" y="51" textLength="336.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">- 6 PAX - 7 PNR - 8 BAG - 9 UTIL --</text>
+<text x="16.0" y="71" textLength="556.8" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">  STAFF  NAME                        RANK AL  BASE  DUTIES</text>
+<rect x="16.0" y="76" width="768.0" height="20" fill="#8dff8a"/>
+<text x="16.0" y="91" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#000">  10000  YILMAZ/LEANDER              CPT  ZN  ORS   3                           </text>
+<text x="16.0" y="111" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  10389  DRAGOMIR/MAREN              FO   ZN  ORS   3                           </text>
+<text x="16.0" y="131" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  10778  ABERNATHY/PIETRO            PUR  ZN  ORS   3                           </text>
+<text x="16.0" y="151" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  11167  ACHTERBERG/GRETA            FA   ZN  ORS   3                           </text>
+<text x="16.0" y="171" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  11556  KOWALCZYK/ADA               FA   ZN  ORS   3                           </text>
+<text x="16.0" y="191" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  11945  GALLAGHER/PIETRO            FA   ZN  ORS   3                           </text>
+<text x="16.0" y="211" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  12334  OKONKWO/JONAS               FA   ZN  ORS   3                           </text>
+<text x="16.0" y="231" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  12723  QUINTERO/OLIVIA             CPT  KR  AMB   3                           </text>
+<text x="16.0" y="251" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  13112  ACHTERBERG/GRETA            FO   KR  AMB   3                           </text>
+<text x="16.0" y="271" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  13501  DRAGOMIR/ZORA               PUR  KR  AMB   3                           </text>
+<text x="16.0" y="291" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  13890  IVANOVA/HUGO                FA   KR  AMB   3                           </text>
+<text x="16.0" y="311" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  14279  KOWALCZYK/ELENA             FA   KR  AMB   3                           </text>
+<text x="16.0" y="331" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  14668  DESROCHES/PIETRO            FA   KR  AMB   3                           </text>
+<text x="16.0" y="351" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  15057  FONTAINE/JONAS              FA   KR  AMB   3                           </text>
+<text x="16.0" y="371" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  15446  CHAUDHRY/LEANDER            CPT  XA  NVK   3                           </text>
+<text x="16.0" y="391" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  15835  YILMAZ/INGRID               FO   XA  NVK   3                           </text>
+<text x="16.0" y="411" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  16224  HAKIMI/ZORA                 PUR  XA  NVK   3                           </text>
+<text x="16.0" y="431" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  16613  DESROCHES/DMITRI            FA   XA  NVK   3                           </text>
+<text x="16.0" y="451" textLength="614.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> &gt;                                                              </text>
+<text x="630.4" y="451" textLength="144.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6"> LINE 1 OF 636 </text>
+<text x="25.6" y="471" textLength="48.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">ENTER</text>
+<text x="73.6" y="471" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=DISPLAY  </text>
+<text x="169.6" y="471" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F7</text>
+<text x="188.8" y="471" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=BKWD  </text>
+<text x="256.0" y="471" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F8</text>
+<text x="275.2" y="471" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=FWD  </text>
+<text x="332.8" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">/</text>
+<text x="342.4" y="471" textLength="86.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=LOCATE  </text>
+<text x="428.8" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F</text>
+<text x="438.4" y="471" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=FILL  </text>
+<text x="505.6" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">Q</text>
+<text x="515.2" y="471" textLength="268.8" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=SIGN OFF                   </text>
+<rect x="16.0" y="476" width="758.4" height="20" fill="#33c94a"/>
+<text x="16.0" y="491" textLength="758.4" lengthAdjust="spacingAndGlyphs" fill="#000"> 1A  ONLINE                               240 FLIGHTS  1200 BOOKINGS  LU FLT01 </text>
+</g></svg>

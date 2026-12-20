@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 512" width="800" height="512" role="img" aria-label="Bag display">
+<title>Bag display</title>
+<rect width="100%" height="100%" rx="10" fill="#050a05"/>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="16" xml:space="preserve">
+<text x="25.6" y="31" textLength="182.4" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">FLT810  BAG DISPLAY</text>
+<text x="208.0" y="31" textLength="576.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">                   FLIGHT INFORMATION         28DEC27 1320Z </text>
+<text x="16.0" y="51" textLength="595.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">-- 1 FLT - 2 APT - 3 AIRL - 4 FLEET - 5 CREW - 6 PAX - 7 PNR -</text>
+<rect x="611.2" y="36" width="67.2" height="20" fill="#8dff8a"/>
+<text x="611.2" y="51" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#000"> 8 BAG </text>
+<text x="678.4" y="51" textLength="105.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">- 9 UTIL --</text>
+<text x="35.2" y="71" textLength="182.4" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">1.ZN100000  BAG TAG</text>
+<text x="217.6" y="71" textLength="566.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">                         NBR 1 OF 762                      </text>
+<text x="16.0" y="91" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  DESTINATION YKT YAKETSK                                                       </text>
+<text x="16.0" y="111" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  WEIGHT      11 KG  PRIORITY                                                   </text>
+<text x="16.0" y="131" textLength="134.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  STATUS      </text>
+<text x="150.4" y="131" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">LOADED</text>
+<text x="16.0" y="171" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  BOOKING     762VB8  HAKIMI/ADA MS                                             </text>
+<text x="16.0" y="191" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  FLIGHT      0000  ZN0100  DRW-YKT  1040  LANDED                               </text>
+<text x="16.0" y="451" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> &gt;                                                                              </text>
+<text x="25.6" y="471" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F3</text>
+<text x="44.8" y="471" textLength="86.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=RETURN  </text>
+<text x="131.2" y="471" textLength="48.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F7/F8</text>
+<text x="179.2" y="471" textLength="115.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=PREV/NEXT  </text>
+<text x="294.4" y="471" textLength="48.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">ENTER</text>
+<text x="342.4" y="471" textLength="86.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=FLIGHT  </text>
+<text x="428.8" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">B</text>
+<text x="438.4" y="471" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=BOOKING  </text>
+<text x="534.4" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">Q</text>
+<text x="544.0" y="471" textLength="240.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=SIGN OFF                </text>
+<rect x="16.0" y="476" width="758.4" height="20" fill="#33c94a"/>
+<text x="16.0" y="491" textLength="758.4" lengthAdjust="spacingAndGlyphs" fill="#000"> 1A  ONLINE                               240 FLIGHTS  1200 BOOKINGS  LU FLT01 </text>
+</g></svg>

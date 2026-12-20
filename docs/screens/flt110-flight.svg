@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 512" width="800" height="512" role="img" aria-label="FLT110 flight information display">
+<title>FLT110 flight information display</title>
+<rect width="100%" height="100%" rx="10" fill="#050a05"/>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="16" xml:space="preserve">
+<text x="25.6" y="31" textLength="326.4" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">FLT110  FLIGHT INFORMATION DISPLAY</text>
+<text x="352.0" y="31" textLength="432.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">    FLIGHT INFORMATION         28DEC27 1320Z </text>
+<text x="16.0" y="51" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">--</text>
+<rect x="35.2" y="36" width="67.2" height="20" fill="#8dff8a"/>
+<text x="35.2" y="51" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#000"> 1 FLT </text>
+<text x="102.4" y="51" textLength="681.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">- 2 APT - 3 AIRL - 4 FLEET - 5 CREW - 6 PAX - 7 PNR - 8 BAG - 9 UTIL --</text>
+<text x="35.2" y="71" textLength="249.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">1.KR0537  KESTREL REGIONAL</text>
+<text x="284.8" y="71" textLength="499.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">                  NBR 134 OF 240                    </text>
+<text x="16.0" y="91" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ROUTE       AMB AMBRECHT - TSQ TESSAQUIN                                      </text>
+<text x="16.0" y="111" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  EQUIPMENT   A320  DISTANCE 1103 NM  BLOCK 3H00                                </text>
+<text x="16.0" y="131" textLength="441.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  DEPARTURE   STD 1322Z 1422LT                </text>
+<text x="457.6" y="131" textLength="134.4" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold" text-decoration="underline">ETD 1342Z  +20</text>
+<text x="16.0" y="151" textLength="441.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ARRIVAL     STA 1622Z 1622LT                </text>
+<text x="457.6" y="151" textLength="86.4" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold" text-decoration="underline">ETA 1642Z</text>
+<text x="16.0" y="171" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  GATE        D14   TERMINAL 2                TAIL GR-MWZ                       </text>
+<text x="16.0" y="191" textLength="134.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  STATUS      </text>
+<text x="150.4" y="191" textLength="76.8" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">BOARDING</text>
+<text x="25.6" y="231" textLength="374.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">+-[ CABIN ]---------------------------+</text>
+<text x="409.6" y="231" textLength="364.8" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">+-[ AIRPORTS ]-----------------------+</text>
+<text x="25.6" y="251" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="44.8" y="251" textLength="278.4" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">            SEATS   BKD   AVL</text>
+<text x="390.4" y="251" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="409.6" y="251" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="428.8" y="251" textLength="220.8" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">AMB AMBRECHT KAISERFELD</text>
+<text x="764.8" y="251" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="25.6" y="271" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="35.2" y="271" textLength="355.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> C BUSINESS     12    10     2       </text>
+<text x="390.4" y="271" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="409.6" y="271" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="419.2" y="271" textLength="345.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> AMBRECHT, GRAULAND  UTC+1          </text>
+<text x="764.8" y="271" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="25.6" y="291" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="35.2" y="291" textLength="355.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> Y ECONOMY     150   108    42       </text>
+<text x="390.4" y="291" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="409.6" y="291" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="764.8" y="291" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="25.6" y="311" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="44.8" y="311" textLength="278.4" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">LOAD          162   118   72%</text>
+<text x="390.4" y="311" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="409.6" y="311" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="428.8" y="311" textLength="201.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">TSQ TESSAQUIN CENTRAL</text>
+<text x="764.8" y="311" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="25.6" y="331" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="390.4" y="331" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="409.6" y="331" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="419.2" y="331" textLength="345.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> TESSAQUIN, LUSMORA  UTC+0          </text>
+<text x="764.8" y="331" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="25.6" y="351" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="390.4" y="351" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="409.6" y="351" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="764.8" y="351" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="25.6" y="371" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="390.4" y="371" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="409.6" y="371" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="764.8" y="371" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="25.6" y="391" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="390.4" y="391" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="409.6" y="391" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="764.8" y="391" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="25.6" y="411" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="390.4" y="411" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="409.6" y="411" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="764.8" y="411" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">|</text>
+<text x="25.6" y="431" textLength="374.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">+-------------------------------------+</text>
+<text x="409.6" y="431" textLength="364.8" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">+------------------------------------+</text>
+<text x="16.0" y="451" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> &gt;                                                                              </text>
+<text x="25.6" y="471" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F3</text>
+<text x="44.8" y="471" textLength="86.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=RETURN  </text>
+<text x="131.2" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">M</text>
+<text x="140.8" y="471" textLength="105.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=MANIFEST  </text>
+<text x="246.4" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">C</text>
+<text x="256.0" y="471" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=CREW  </text>
+<text x="323.2" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">T</text>
+<text x="332.8" y="471" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=TAIL  </text>
+<text x="400.0" y="471" textLength="28.8" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">A/Z</text>
+<text x="428.8" y="471" textLength="105.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=AIRPORTS  </text>
+<text x="534.4" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">Q</text>
+<text x="544.0" y="471" textLength="240.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=SIGN OFF                </text>
+<rect x="16.0" y="476" width="758.4" height="20" fill="#33c94a"/>
+<text x="16.0" y="491" textLength="758.4" lengthAdjust="spacingAndGlyphs" fill="#000"> 1A  ONLINE                               240 FLIGHTS  1200 BOOKINGS  LU FLT01 </text>
+</g></svg>

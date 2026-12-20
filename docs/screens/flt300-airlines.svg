@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 512" width="800" height="512" role="img" aria-label="FLT300 airline directory">
+<title>FLT300 airline directory</title>
+<rect width="100%" height="100%" rx="10" fill="#050a05"/>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="16" xml:space="preserve">
+<text x="25.6" y="31" textLength="240.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">FLT300  AIRLINE DIRECTORY</text>
+<text x="265.6" y="31" textLength="518.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">             FLIGHT INFORMATION         28DEC27 1320Z </text>
+<text x="16.0" y="51" textLength="172.8" lengthAdjust="spacingAndGlyphs" fill="#33c94a">-- 1 FLT - 2 APT -</text>
+<rect x="188.8" y="36" width="76.8" height="20" fill="#8dff8a"/>
+<text x="188.8" y="51" textLength="76.8" lengthAdjust="spacingAndGlyphs" fill="#000"> 3 AIRL </text>
+<text x="265.6" y="51" textLength="518.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">- 4 FLEET - 5 CREW - 6 PAX - 7 PNR - 8 BAG - 9 UTIL --</text>
+<text x="16.0" y="71" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">  CD  NAME                CALLSIGN    HUB  COUNTRY      ALLIANCE  FNDD FLEET</text>
+<rect x="16.0" y="76" width="768.0" height="20" fill="#8dff8a"/>
+<text x="16.0" y="91" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#000">  XA  AURORA AIRWAYS      AURORA      NVK  VALDRIA      SKYCIRCLE 1948    25    </text>
+<text x="16.0" y="111" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  QV  QUILLVALE AIR       QUILLVALE   TSQ  LUSMORA      -         1971    22    </text>
+<text x="16.0" y="131" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  KR  KESTREL REGIONAL    KESTREL     AMB  GRAULAND     SKYCIRCLE 1989    19    </text>
+<text x="16.0" y="151" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  VL  VELLUM AIRLINES     VELLUM      KZD  SARHADDIN    MERIDIAN  1962    24    </text>
+<text x="16.0" y="171" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ZN  ZENITH NORDIC       ZENITH      ORS  NORRHEIM     MERIDIAN  1957    25    </text>
+<text x="16.0" y="451" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> &gt;                                                                              </text>
+<text x="25.6" y="471" textLength="48.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">ENTER</text>
+<text x="73.6" y="471" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=DISPLAY  </text>
+<text x="169.6" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F</text>
+<text x="179.2" y="471" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=FILL  </text>
+<text x="246.4" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">Q</text>
+<text x="256.0" y="471" textLength="528.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=SIGN OFF                                              </text>
+<rect x="16.0" y="476" width="758.4" height="20" fill="#33c94a"/>
+<text x="16.0" y="491" textLength="758.4" lengthAdjust="spacingAndGlyphs" fill="#000"> 1A  ONLINE                               240 FLIGHTS  1200 BOOKINGS  LU FLT01 </text>
+</g></svg>

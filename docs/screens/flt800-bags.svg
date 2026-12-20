@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 512" width="800" height="512" role="img" aria-label="FLT800 baggage list">
+<title>FLT800 baggage list</title>
+<rect width="100%" height="100%" rx="10" fill="#050a05"/>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="16" xml:space="preserve">
+<text x="25.6" y="31" textLength="192.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">FLT800  BAGGAGE LIST</text>
+<text x="217.6" y="31" textLength="566.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">                  FLIGHT INFORMATION         28DEC27 1320Z </text>
+<text x="16.0" y="51" textLength="595.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">-- 1 FLT - 2 APT - 3 AIRL - 4 FLEET - 5 CREW - 6 PAX - 7 PNR -</text>
+<rect x="611.2" y="36" width="67.2" height="20" fill="#8dff8a"/>
+<text x="611.2" y="51" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#000"> 8 BAG </text>
+<text x="678.4" y="51" textLength="105.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">- 9 UTIL --</text>
+<text x="16.0" y="71" textLength="691.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">  TAG       RECLOC  NAME                    FLIGHT  DST  KG  PRIO STATUS</text>
+<rect x="16.0" y="76" width="768.0" height="20" fill="#8dff8a"/>
+<text x="16.0" y="91" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#000">  ZN100000  762VB8  HAKIMI/ADA MS           ZN0100  YKT  11  PRIO LOADED        </text>
+<text x="16.0" y="111" textLength="633.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ZN100389  762VB8  HAKIMI/ADA MS           ZN0100  YKT  21  PRIO </text>
+<text x="649.6" y="111" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">LOADED</text>
+<text x="16.0" y="131" textLength="633.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ZN100778  762VB8  HAKIMI/ADA MS           ZN0100  YKT  27  PRIO </text>
+<text x="649.6" y="131" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">LOADED</text>
+<text x="16.0" y="151" textLength="633.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ZN101556  QKH5ES  UDOVIC/RASHIDA MS       ZN0100  YKT  13       </text>
+<text x="649.6" y="151" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">LOADED</text>
+<text x="16.0" y="171" textLength="633.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ZN101945  QKH5ES  UDOVIC/RASHIDA MS       ZN0100  YKT   8       </text>
+<text x="649.6" y="171" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">LOADED</text>
+<text x="16.0" y="191" textLength="633.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ZN103112  T68WNF  LINDQVIST/ZORA MS       ZN0100  YKT  23       </text>
+<text x="649.6" y="191" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">LOADED</text>
+<text x="16.0" y="211" textLength="633.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ZN103501  T68WNF  LINDQVIST/ZORA MS       ZN0100  YKT   7       </text>
+<text x="649.6" y="211" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">LOADED</text>
+<text x="16.0" y="231" textLength="633.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ZN106224  ZGFKHK  OKONKWO/RASHIDA MISS    ZN0100  YKT  12       </text>
+<text x="649.6" y="231" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">LOADED</text>
+<text x="16.0" y="251" textLength="633.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ZN106613  ZGFKHK  OKONKWO/RASHIDA MISS    ZN0100  YKT  31       </text>
+<text x="649.6" y="251" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">LOADED</text>
+<text x="16.0" y="271" textLength="633.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  KR109336  JB8MT7  GALLAGHER/LEANDER MR    KR0489  YKT  25       </text>
+<text x="649.6" y="271" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">LOADED</text>
+<text x="16.0" y="291" textLength="633.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  KR109725  JB8MT7  GALLAGHER/LEANDER MR    KR0489  YKT  11       </text>
+<text x="649.6" y="291" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">LOADED</text>
+<text x="16.0" y="311" textLength="633.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  KR112448  7Q98K2  CHAUDHRY/ZORA MS        KR0489  YKT  21  PRIO </text>
+<text x="649.6" y="311" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold" text-decoration="underline">MISHANDLED</text>
+<text x="16.0" y="331" textLength="633.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  XA120228  7V49UT  KOWALCZYK/HUGO MR       XA0878  MRB  15       </text>
+<text x="649.6" y="331" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">LOADED</text>
+<text x="16.0" y="351" textLength="633.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  KR123340  Q526ZQ  EKSTROM/YUSUF MR        KR0367  MRB  20       </text>
+<text x="649.6" y="351" textLength="86.4" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold" text-decoration="underline">OFFLOADED</text>
+<text x="16.0" y="371" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  KR124896  77R8AK  CHAUDHRY/VIKTOR MR      KR0367  MRB  25  PRIO CHECKED       </text>
+<text x="16.0" y="391" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  KR126452  DD5UEJ  JANSSEN/ADA MRS         KR0367  MRB  20       CHECKED       </text>
+<text x="16.0" y="411" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  KR129564  RDWDHH  MARCHETTI/MAREN MRS     KR0367  MRB   7       CHECKED       </text>
+<text x="16.0" y="431" textLength="633.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  XA131120  4L849K  UDOVIC/PIETRO MR        XA0756  EMR  32       </text>
+<text x="649.6" y="431" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">LOADED</text>
+<text x="16.0" y="451" textLength="614.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> &gt;                                                              </text>
+<text x="630.4" y="451" textLength="144.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6"> LINE 1 OF 762 </text>
+<text x="25.6" y="471" textLength="48.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">ENTER</text>
+<text x="73.6" y="471" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=DISPLAY  </text>
+<text x="169.6" y="471" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F7</text>
+<text x="188.8" y="471" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=BKWD  </text>
+<text x="256.0" y="471" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F8</text>
+<text x="275.2" y="471" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=FWD  </text>
+<text x="332.8" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">/</text>
+<text x="342.4" y="471" textLength="86.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=LOCATE  </text>
+<text x="428.8" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F</text>
+<text x="438.4" y="471" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=FILL  </text>
+<text x="505.6" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">Q</text>
+<text x="515.2" y="471" textLength="268.8" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=SIGN OFF                   </text>
+<rect x="16.0" y="476" width="758.4" height="20" fill="#33c94a"/>
+<text x="16.0" y="491" textLength="758.4" lengthAdjust="spacingAndGlyphs" fill="#000"> 1A  ONLINE                               240 FLIGHTS  1200 BOOKINGS  LU FLT01 </text>
+</g></svg>

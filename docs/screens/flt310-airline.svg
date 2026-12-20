@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 512" width="800" height="512" role="img" aria-label="Airline display">
+<title>Airline display</title>
+<rect width="100%" height="100%" rx="10" fill="#050a05"/>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="16" xml:space="preserve">
+<text x="25.6" y="31" textLength="220.8" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">FLT310  AIRLINE DISPLAY</text>
+<text x="246.4" y="31" textLength="537.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">               FLIGHT INFORMATION         28DEC27 1320Z </text>
+<text x="16.0" y="51" textLength="172.8" lengthAdjust="spacingAndGlyphs" fill="#33c94a">-- 1 FLT - 2 APT -</text>
+<rect x="188.8" y="36" width="76.8" height="20" fill="#8dff8a"/>
+<text x="188.8" y="51" textLength="76.8" lengthAdjust="spacingAndGlyphs" fill="#000"> 3 AIRL </text>
+<text x="265.6" y="51" textLength="518.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">- 4 FLEET - 5 CREW - 6 PAX - 7 PNR - 8 BAG - 9 UTIL --</text>
+<text x="35.2" y="71" textLength="192.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">1.XA  AURORA AIRWAYS</text>
+<text x="227.2" y="71" textLength="556.8" lengthAdjust="spacingAndGlyphs" fill="#33c94a">                        NBR 1 OF 5                        </text>
+<text x="16.0" y="91" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  CALLSIGN    AURORA                                                            </text>
+<text x="16.0" y="111" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  HUB         NVK NOVIKAR, VALDRIA                                              </text>
+<text x="16.0" y="131" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ALLIANCE    SKYCIRCLE  FOUNDED 1948                                           </text>
+<text x="25.6" y="171" textLength="748.8" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">+-[ FLEET (25) ]-------------------------------------------------------------+</text>
+<text x="25.6" y="191" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<rect x="35.2" y="176" width="729.6" height="20" fill="#8dff8a"/>
+<text x="35.2" y="191" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#000"> VD-CQK  A320    0/ 12/150  BUILT 2011  4 SECTORS                           </text>
+<text x="764.8" y="191" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="211" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="35.2" y="211" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> VD-DUI  A359   12/ 42/261  BUILT 2011  2 SECTORS                           </text>
+<text x="764.8" y="211" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="231" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="35.2" y="231" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> VD-FNF  AT76    0/  0/ 70  BUILT 2024  1 SECTORS                           </text>
+<text x="764.8" y="231" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="251" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="35.2" y="251" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> VD-GCE  A359   12/ 42/261  BUILT 2023  3 SECTORS                           </text>
+<text x="764.8" y="251" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="271" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="35.2" y="271" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> VD-IYZ  A320    0/ 12/150  BUILT 2010  4 SECTORS                           </text>
+<text x="764.8" y="271" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="291" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="35.2" y="291" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> VD-KCX  A359   12/ 42/261  BUILT 1996  2 SECTORS                           </text>
+<text x="764.8" y="291" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="311" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="35.2" y="311" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> VD-OSP  A359   12/ 42/261  BUILT 2016  2 SECTORS                           </text>
+<text x="764.8" y="311" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="331" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="35.2" y="331" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> VD-RAL  B738    0/ 16/146  BUILT 2019  4 SECTORS                           </text>
+<text x="764.8" y="331" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="351" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="35.2" y="351" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> VD-SEJ  B789    8/ 48/234  BUILT 2024  3 SECTORS                           </text>
+<text x="764.8" y="351" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="371" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="35.2" y="371" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> VD-TIH  B738    0/ 16/146  BUILT 1997  3 SECTORS                           </text>
+<text x="764.8" y="371" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="391" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="35.2" y="391" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> VD-UMF  E190    0/ 12/ 88  BUILT 2019  3 SECTORS                           </text>
+<text x="764.8" y="391" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="411" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="35.2" y="411" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> VD-YMY  A320    0/ 12/150  BUILT 2010  2 SECTORS                           </text>
+<text x="764.8" y="411" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="25.6" y="431" textLength="748.8" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">+--------------------------------------------------------------------- MORE--+</text>
+<text x="16.0" y="451" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> &gt;                                                                              </text>
+<text x="25.6" y="471" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F3</text>
+<text x="44.8" y="471" textLength="86.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=RETURN  </text>
+<text x="131.2" y="471" textLength="48.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F7/F8</text>
+<text x="179.2" y="471" textLength="115.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=PREV/NEXT  </text>
+<text x="294.4" y="471" textLength="48.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">ENTER</text>
+<text x="342.4" y="471" textLength="105.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=AIRCRAFT  </text>
+<text x="448.0" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">Q</text>
+<text x="457.6" y="471" textLength="326.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=SIGN OFF                         </text>
+<rect x="16.0" y="476" width="758.4" height="20" fill="#33c94a"/>
+<text x="16.0" y="491" textLength="758.4" lengthAdjust="spacingAndGlyphs" fill="#000"> 1A  ONLINE                               240 FLIGHTS  1200 BOOKINGS  LU FLT01 </text>
+</g></svg>

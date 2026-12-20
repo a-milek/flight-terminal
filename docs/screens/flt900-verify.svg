@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 512" width="800" height="512" role="img" aria-label="Store verification">
+<title>Store verification</title>
+<rect width="100%" height="100%" rx="10" fill="#050a05"/>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="16" xml:space="preserve">
+<text x="25.6" y="31" textLength="230.4" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">FLT900  SYSTEM UTILITIES</text>
+<text x="256.0" y="31" textLength="528.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">              FLIGHT INFORMATION         28DEC27 1320Z </text>
+<text x="16.0" y="51" textLength="672.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">-- 1 FLT - 2 APT - 3 AIRL - 4 FLEET - 5 CREW - 6 PAX - 7 PNR - 8 BAG -</text>
+<rect x="688.0" y="36" width="76.8" height="20" fill="#8dff8a"/>
+<text x="688.0" y="51" textLength="76.8" lengthAdjust="spacingAndGlyphs" fill="#000"> 9 UTIL </text>
+<text x="764.8" y="51" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">--</text>
+<text x="35.2" y="71" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">STATISTICS</text>
+<text x="476.8" y="71" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">ACTIONS</text>
+<text x="16.0" y="91" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  AIRPORTS     20 OF 64                          FILL FLIGHTS AND BOOKINGS...   </text>
+<text x="16.0" y="111" textLength="460.8" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  FLIGHTS      240 OF 1024                      </text>
+<rect x="476.8" y="96" width="297.6" height="20" fill="#8dff8a"/>
+<text x="476.8" y="111" textLength="297.6" lengthAdjust="spacingAndGlyphs" fill="#000"> VERIFY THE STORE              </text>
+<text x="16.0" y="131" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  PASSENGERS   600 OF 1024                       REFRESH STATISTICS             </text>
+<text x="16.0" y="151" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  BOOKINGS     1200 OF 4096                      RESET FLIGHT STORE             </text>
+<text x="16.0" y="171" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  AIRLINES     5 OF 16                                                          </text>
+<text x="16.0" y="191" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  AIRCRAFT     115 OF 256                                                       </text>
+<text x="16.0" y="211" textLength="134.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  CREW        </text>
+<text x="150.4" y="211" textLength="489.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">+-[ VERIFY ]--------------------------------------+</text>
+<text x="16.0" y="231" textLength="134.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  BAGS        </text>
+<text x="150.4" y="231" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="179.2" y="231" textLength="432.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">PASS: 20 APT 5 AIRL 115 ACFT 636 CREW 240 FLT</text>
+<text x="630.4" y="231" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="16.0" y="251" textLength="134.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  PARTITION   </text>
+<text x="150.4" y="251" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="160.0" y="251" textLength="470.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  600 PAX 1200 BKG 762 BAGS; 0 BAD; 0 MS         </text>
+<text x="630.4" y="251" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="35.2" y="271" textLength="115.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">BUCKETS     </text>
+<text x="150.4" y="271" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="630.4" y="271" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="16.0" y="291" textLength="134.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  OVERFLOWS   </text>
+<text x="150.4" y="291" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="544.0" y="291" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold" text-decoration="underline">[ OK ]</text>
+<text x="630.4" y="291" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">|</text>
+<text x="35.2" y="311" textLength="115.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">MAP OPS     </text>
+<text x="150.4" y="311" textLength="489.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">+-------------------------------------------------+</text>
+<text x="35.2" y="331" textLength="326.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6">FLASH        500873 RD, 0 WR, 0 ER</text>
+<text x="35.2" y="371" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">OUTPUT</text>
+<text x="35.2" y="391" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">VERIFY PASS: 20 APT 5 AIRL 115 ACFT 636 CREW 240 FLT; 600 PAX 1200 BKG 762 B</text>
+<text x="16.0" y="451" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> &gt;                                                                              </text>
+<text x="25.6" y="471" textLength="48.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">ENTER</text>
+<text x="73.6" y="471" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=EXECUTE  </text>
+<text x="169.6" y="471" textLength="28.8" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">TAB</text>
+<text x="198.4" y="471" textLength="134.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=NEXT SCREEN  </text>
+<text x="332.8" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">Q</text>
+<text x="342.4" y="471" textLength="441.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=SIGN OFF                                     </text>
+<rect x="16.0" y="476" width="758.4" height="20" fill="#33c94a"/>
+<text x="16.0" y="491" textLength="758.4" lengthAdjust="spacingAndGlyphs" fill="#000"> 1A  ONLINE                               240 FLIGHTS  1200 BOOKINGS  LU FLT01 </text>
+</g></svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 512" width="800" height="512" role="img" aria-label="FLT600 passenger list">
+<title>FLT600 passenger list</title>
+<rect width="100%" height="100%" rx="10" fill="#050a05"/>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="16" xml:space="preserve">
+<text x="25.6" y="31" textLength="211.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">FLT600  PASSENGER LIST</text>
+<text x="236.8" y="31" textLength="547.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">                FLIGHT INFORMATION         28DEC27 1320Z </text>
+<text x="16.0" y="51" textLength="441.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">-- 1 FLT - 2 APT - 3 AIRL - 4 FLEET - 5 CREW -</text>
+<rect x="457.6" y="36" width="67.2" height="20" fill="#8dff8a"/>
+<text x="457.6" y="51" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#000"> 6 PAX </text>
+<text x="524.8" y="51" textLength="259.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">- 7 PNR - 8 BAG - 9 UTIL --</text>
+<text x="16.0" y="71" textLength="729.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">  NBR   NAME                        TTL   NATIONALITY  BORN  FFP        TIER</text>
+<rect x="16.0" y="76" width="768.0" height="20" fill="#8dff8a"/>
+<text x="16.0" y="91" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#000">  0001  HAKIMI/ADA                  MS    OSTRAVA NORD 2009                     </text>
+<text x="16.0" y="111" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0002  UDOVIC/RASHIDA              MS    SARHADDIN    1949                     </text>
+<text x="16.0" y="131" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0003  LINDQVIST/ZORA              MS    SARHADDIN    2006  VL0338511  BLUE    </text>
+<text x="16.0" y="151" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0004  TANAKA/WILHELMINA           MS    OSTRAVA NORD 2002                     </text>
+<text x="16.0" y="171" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0005  OKONKWO/RASHIDA             MISS  QALENDAR     2012  XA3096482  BLUE    </text>
+<text x="16.0" y="191" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0006  OKONKWO/KAMALA              MS    SARHADDIN    2009  VL2604194  BLUE    </text>
+<text x="16.0" y="211" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0007  GALLAGHER/LEANDER           MR    SARHADDIN    1990                     </text>
+<text x="16.0" y="231" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0008  DESROCHES/SOREN             MR    NORRHEIM     1960  ZN9486634  BLUE    </text>
+<text x="16.0" y="251" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0009  CHAUDHRY/ZORA               MS    VALDRIA      2000  XA1548263  GOLD    </text>
+<text x="16.0" y="271" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0010  LINDQVIST/GRETA             MRS   LUSMORA      1994  KR0785987  BLUE    </text>
+<text x="16.0" y="291" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0011  HAKIMI/YUSUF                MR    MONTECAIA    1955                     </text>
+<text x="16.0" y="311" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0012  BRENNAN/TAMSIN              MRS   VALDRIA      1973                     </text>
+<text x="16.0" y="331" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0013  DESROCHES/ZORA              MRS   LUSMORA      1949  XA4944265  BLUE    </text>
+<text x="16.0" y="351" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0014  KOWALCZYK/HUGO              MR    LUSMORA      1972                     </text>
+<text x="16.0" y="371" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0015  WINTERBOURNE/YUSUF          MR    LUSMORA      1989                     </text>
+<text x="16.0" y="391" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0016  EKSTROM/YUSUF               MR    VALDRIA      1949  VL2602965  BLUE    </text>
+<text x="16.0" y="411" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0017  CHAUDHRY/VIKTOR             MR    SARHADDIN    1960  KR7356086  SILVER  </text>
+<text x="16.0" y="431" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  0018  JANSSEN/ADA                 MRS   SARHADDIN    1959                     </text>
+<text x="16.0" y="451" textLength="614.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> &gt;                                                              </text>
+<text x="630.4" y="451" textLength="144.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6"> LINE 1 OF 600 </text>
+<text x="25.6" y="471" textLength="48.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">ENTER</text>
+<text x="73.6" y="471" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=DISPLAY  </text>
+<text x="169.6" y="471" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F7</text>
+<text x="188.8" y="471" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=BKWD  </text>
+<text x="256.0" y="471" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F8</text>
+<text x="275.2" y="471" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=FWD  </text>
+<text x="332.8" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">/</text>
+<text x="342.4" y="471" textLength="86.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=LOCATE  </text>
+<text x="428.8" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F</text>
+<text x="438.4" y="471" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=FILL  </text>
+<text x="505.6" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">Q</text>
+<text x="515.2" y="471" textLength="268.8" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=SIGN OFF                   </text>
+<rect x="16.0" y="476" width="758.4" height="20" fill="#33c94a"/>
+<text x="16.0" y="491" textLength="758.4" lengthAdjust="spacingAndGlyphs" fill="#000"> 1A  ONLINE                               240 FLIGHTS  1200 BOOKINGS  LU FLT01 </text>
+</g></svg>

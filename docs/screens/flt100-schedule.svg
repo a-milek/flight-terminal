@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 512" width="800" height="512" role="img" aria-label="FLT100 departure schedule">
+<title>FLT100 departure schedule</title>
+<rect width="100%" height="100%" rx="10" fill="#050a05"/>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="16" xml:space="preserve">
+<text x="25.6" y="31" textLength="249.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">FLT100  DEPARTURE SCHEDULE</text>
+<text x="275.2" y="31" textLength="508.8" lengthAdjust="spacingAndGlyphs" fill="#33c94a">            FLIGHT INFORMATION         28DEC27 1320Z </text>
+<text x="16.0" y="51" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">--</text>
+<rect x="35.2" y="36" width="67.2" height="20" fill="#8dff8a"/>
+<text x="35.2" y="51" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#000"> 1 FLT </text>
+<text x="102.4" y="51" textLength="681.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">- 2 APT - 3 AIRL - 4 FLEET - 5 CREW - 6 PAX - 7 PNR - 8 BAG - 9 UTIL --</text>
+<text x="16.0" y="71" textLength="681.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">  FLIGHT  FRM TO   DESTINATION            STD   EST  EQPT  GATE  STATUS</text>
+<rect x="16.0" y="76" width="768.0" height="20" fill="#8dff8a"/>
+<text x="16.0" y="91" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#000">  KR0537  AMB TSQ  TESSAQUIN             1322  1342  A320  D14   BOARDING       </text>
+<text x="16.0" y="111" textLength="624.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  VL0926  LYF QRT  QIRAT                 1328        A359  B3    </text>
+<text x="640.0" y="111" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold" text-decoration="underline">FINAL CALL</text>
+<text x="16.0" y="131" textLength="624.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  XA0415  SLT TSQ  TESSAQUIN             1333  1428  B789  A6    </text>
+<text x="640.0" y="131" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold" text-decoration="underline">DELAYED</text>
+<text x="16.0" y="151" textLength="624.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  KR0804  QRT NVK  NOVIKAR               1338        A359  C5    </text>
+<text x="640.0" y="151" textLength="76.8" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">BOARDING</text>
+<text x="16.0" y="171" textLength="624.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ZN0293  PLM AMB  AMBRECHT              1344        A320  A7    </text>
+<text x="640.0" y="171" textLength="76.8" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">BOARDING</text>
+<text x="16.0" y="191" textLength="624.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  QV0682  PLM QRT  QIRAT                 1348  1443  A359  C3    </text>
+<text x="640.0" y="191" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold" text-decoration="underline">DELAYED</text>
+<text x="16.0" y="211" textLength="624.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  XA0171  DRW EMR  EMBERLINE             1354        B738  B12   </text>
+<text x="640.0" y="211" textLength="76.8" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">BOARDING</text>
+<text x="16.0" y="231" textLength="624.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  KR0560  AMB DRW  DUNRAVEN              1400  1430  A320  A18   </text>
+<text x="640.0" y="231" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold" text-decoration="underline">DELAYED</text>
+<text x="16.0" y="251" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ZN0949  AMB HGV  HEGVANGEN             1408        B738  A12   ON TIME        </text>
+<text x="16.0" y="271" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ZN0438  LYF CVN  CAVENNA               1414        B789  D3    ON TIME        </text>
+<text x="16.0" y="291" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  VL0827  VRN HGV  HEGVANGEN             1418        B738  D10   ON TIME        </text>
+<text x="16.0" y="311" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  KR0316  WLD NVK  NOVIKAR               1424        B738  A5    ON TIME        </text>
+<text x="16.0" y="331" textLength="624.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ZN0705  DRW QRT  QIRAT                 1433  1448  B789  C5    </text>
+<text x="640.0" y="331" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold" text-decoration="underline">DELAYED</text>
+<text x="16.0" y="351" textLength="624.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  VL0194  PLM TRG  TORGALLA              1440  1510  B789  A2    </text>
+<text x="640.0" y="351" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold" text-decoration="underline">DELAYED</text>
+<text x="16.0" y="371" textLength="624.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  VL0583  YKT NVK  NOVIKAR               1444  1514  B789  B4    </text>
+<text x="640.0" y="371" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold" text-decoration="underline">DELAYED</text>
+<text x="16.0" y="391" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  KR0972  QRT CVN  CAVENNA               1448        B738  A4    ON TIME        </text>
+<text x="16.0" y="411" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  XA0461  AMB EMR  EMBERLINE             1457        A320  B29   ON TIME        </text>
+<text x="16.0" y="431" textLength="768.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">  ZN0850  EMR VRN  VARENKO               1503        B789  B7    ON TIME        </text>
+<text x="16.0" y="451" textLength="595.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a"> &gt;                                                            </text>
+<text x="611.2" y="451" textLength="163.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a" opacity="0.6"> LINE 134 OF 240 </text>
+<text x="25.6" y="471" textLength="48.0" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">ENTER</text>
+<text x="73.6" y="471" textLength="96.0" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=DISPLAY  </text>
+<text x="169.6" y="471" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F7</text>
+<text x="188.8" y="471" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=BKWD  </text>
+<text x="256.0" y="471" textLength="19.2" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F8</text>
+<text x="275.2" y="471" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=FWD  </text>
+<text x="332.8" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">/</text>
+<text x="342.4" y="471" textLength="86.4" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=LOCATE  </text>
+<text x="428.8" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">N</text>
+<text x="438.4" y="471" textLength="57.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=NOW  </text>
+<text x="496.0" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">F</text>
+<text x="505.6" y="471" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=FILL  </text>
+<text x="572.8" y="471" textLength="9.6" lengthAdjust="spacingAndGlyphs" fill="#8dff8a" font-weight="bold">Q</text>
+<text x="582.4" y="471" textLength="201.6" lengthAdjust="spacingAndGlyphs" fill="#33c94a">=SIGN OFF            </text>
+<rect x="16.0" y="476" width="758.4" height="20" fill="#33c94a"/>
+<text x="16.0" y="491" textLength="758.4" lengthAdjust="spacingAndGlyphs" fill="#000"> 1A  ONLINE                               240 FLIGHTS  1200 BOOKINGS  LU FLT01 </text>
+</g></svg>

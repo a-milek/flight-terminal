@@ -21,7 +21,7 @@ manifest:
   projects:
     - name: zephyr
       remote: zephyrproject-rtos
-      revision: 3b42ac0d24bda3d655b70127186bd43115d69223
+      revision: 0b2eef3fa26e079cbc33f09088ba6bdafaa8abfd
       import:
         # Only the modules this application needs; the revisions come from
         # zephyr's own west.yml at the commit above.

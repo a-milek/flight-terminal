@@ -23,7 +23,10 @@ NAME=$(basename "$REPO")
 DBS=$WS/dbs/flights
 SDK_VER=1.0.1
 # The image the simulator is built with, as in build.sh.
-IMAGE=ghcr.io/zephyrproject-rtos/ci-base@sha256:f09a9642ff7558a21f5d0a2a720844c228a73b0d3d3e6112f1cfd7f6d8970bae
+IMAGE=ghcr.io/zephyrproject-rtos/ci-base@sha256:68e800e4f577612e861bc9321d0d358bd9ef6d0ec6f9308f6332df5955865524
+# Zephyr needs a newer pyelftools than the image has; it is installed once into
+# the workspace, as in build.sh.
+ELFTOOLS_VER=0.33
 
 usage() {
 	sed -n '2,/^set -e/p' "${BASH_SOURCE[0]}" | sed '$d; s/^# \{0,1\}//' >&2
@@ -59,7 +62,9 @@ EXE=$BUILD_DIR/zephyr/zephyr.exe
 if $BUILD || [ ! -f "$WS/$EXE" ]; then
 	echo "Building the simulator in $WS/$BUILD_DIR..."
 	docker run --rm --network host -u "$(id -u):$(id -g)" -e HOME=/tmp -v "$WS":/ws -w /ws \
-		"$IMAGE" bash -c "ZEPHYR_SDK_INSTALL_DIR=/ws/.zephyr-sdk/zephyr-sdk-$SDK_VER \
+		"$IMAGE" bash -euo pipefail -c "[ -d /ws/.pydeps/pyelftools-$ELFTOOLS_VER.dist-info ] ||
+		pip install -q --disable-pip-version-check --upgrade --target /ws/.pydeps pyelftools==$ELFTOOLS_VER
+		PYTHONPATH=/ws/.pydeps ZEPHYR_SDK_INSTALL_DIR=/ws/.zephyr-sdk/zephyr-sdk-$SDK_VER \
 		west build -p always -b native_sim -d $BUILD_DIR $NAME/app" |
 		grep -E 'warning:|error:|FAILED|Linking C executable' || true
 	[ -f "$WS/$EXE" ] || { echo "sim.sh: the build failed" >&2; exit 1; }
